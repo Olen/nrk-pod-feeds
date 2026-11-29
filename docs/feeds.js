@@ -753,12 +753,12 @@ const feeds = [
     "title": "De 10 siste fra Julestemning med Live og Ronny",
     "name": "Julestemning med Live og Ronny",
     "description": "Live Nelvik og Ronny Brede Aase har ulikt forhold til jul, men elsker å møtes i julekottet for en deilig og underholdende koselomme i den kanskje mest stressende tiden på året.",
-    "image": "https://gfx.nrk.no/34b1KUmJc5aYifefuP1PLgXhaWkf7I_BrF95YPf6PyGA.jpg",
+    "image": "https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAMn9Fpi3KfsOe1xJB96wR-w.jpg",
     "season": null,
-    "enabled": false,
+    "enabled": true,
     "last_episode": {
-      "title": "Juleinstrumenter i harmoni",
-      "date": "2025-12-24T06:00:00+01:00"
+      "title": "Å du salige førjulstid",
+      "date": "2026-11-29T06:00:00+01:00"
     }
   },
   {
@@ -2182,8 +2182,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Cecilie Fjellhøy: Kjærlighetssvindel",
-      "date": "2026-11-26T06:00:00+01:00"
+      "title": "Panelet: Datingkonsept og robotkjæreste",
+      "date": "2026-11-29T06:00:00+01:00"
     }
   },
   {
