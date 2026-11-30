@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tårnet: Kan vin lukte kun drue?",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Forskningsfronten: Hjernen lurer deg syk",
+      "date": "2026-11-30T06:00:00+01:00"
     }
   },
   {
@@ -69,8 +69,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Mentalitetsmonster",
-      "date": "2026-11-23T06:00:00+01:00"
+      "title": "Matmøbler",
+      "date": "2026-11-30T06:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Å du salige førjulstid",
-      "date": "2026-11-29T06:00:00+01:00"
+      "title": "Lives helsereise",
+      "date": "2026-11-30T06:00:00+01:00"
     }
   },
   {
@@ -823,8 +823,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Pastilleske",
-      "date": "2026-11-23T06:00:00+01:00"
+      "title": "Vedstabler",
+      "date": "2026-11-30T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Julebordene endrer seg",
-      "date": "2026-11-27T05:59:00+01:00"
+      "title": "Ytre høyre kan komme i regjering i Spania",
+      "date": "2026-11-30T05:59:00+01:00"
     }
   },
   {
@@ -1059,8 +1059,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "På hjertet: Matfokuset i julen",
-      "date": "2026-11-27T05:00:00+01:00"
+      "title": "På hjertet: Smågodtsmell",
+      "date": "2026-11-30T05:00:00+01:00"
     }
   },
   {
@@ -1462,8 +1462,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Historiens største bankran: Står atommakt bak?",
-      "date": "2026-11-27T05:59:00+01:00"
+      "title": "Elon Musks Starlink: Går Norge i en felle?",
+      "date": "2026-11-30T05:59:00+01:00"
     }
   },
   {
@@ -1531,8 +1531,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Eit grønt nei og eit grønt ja",
-      "date": "2026-11-27T08:00:00+01:00"
+      "title": "Frps “umulige budsjettkutt”",
+      "date": "2026-11-30T08:00:00+01:00"
     }
   },
   {
@@ -2103,8 +2103,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kunsten å leve i villmarka",
-      "date": "2026-11-23T06:00:00+01:00"
+      "title": "Surfing",
+      "date": "2026-11-30T06:00:00+01:00"
     }
   },
   {
