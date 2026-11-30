@@ -82,8 +82,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Norge til kvartfinalen i Nasjonsligaen",
-      "date": "2026-11-18T03:38:00+01:00"
+      "title": "Fordel å tape mot England?",
+      "date": "2026-11-30T12:48:00+01:00"
     }
   },
   {
@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Frps alternative budsjett",
-      "date": "2026-11-27T19:00:00+01:00"
+      "title": "Budsjett-nei fra MDG",
+      "date": "2026-11-30T19:00:00+01:00"
     }
   },
   {
@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tore Renberg",
-      "date": "2026-11-26T14:00:00+01:00"
+      "title": "Jenny Jenssen",
+      "date": "2026-11-30T13:15:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trumps USA: Venner & fiender",
-      "date": "2026-11-26T14:00:00+01:00"
+      "title": "KI blir mattegeni",
+      "date": "2026-11-30T13:00:00+01:00"
     }
   },
   {
@@ -912,10 +912,10 @@ const feeds = [
     "description": "Pål Plassen utforskar trua, livssynet og verdiane vi navigerer etter i samfunnet.",
     "image": "https://gfx.nrk.no/oRq5i_gA9ar2PEwFR5tG1Q8bhlezjUrmCu1qGi1vMgSw.jpg",
     "season": null,
-    "enabled": false,
+    "enabled": true,
     "last_episode": {
-      "title": "Åndelighet på Granka",
-      "date": "2026-10-06T06:03:00+02:00"
+      "title": "Mitt spesielle 2026: Sigbjørn Skåden",
+      "date": "2026-11-30T06:05:00+01:00"
     }
   },
   {
@@ -1491,8 +1491,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Arin har aldri skjønt juletreprosessen",
-      "date": "2026-11-27T10:00:00+01:00"
+      "title": "Velkommen til «Secret santa»",
+      "date": "2026-11-30T10:00:00+01:00"
     }
   },
   {
@@ -1745,8 +1745,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Anna intervjuer Chris Holsten",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Anna er pick me ",
+      "date": "2026-11-30T06:00:00+01:00"
     }
   },
   {
