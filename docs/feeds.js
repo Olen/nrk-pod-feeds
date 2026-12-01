@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Baksnakk live fra Demokratifestivalen",
-      "date": "2026-11-27T12:00:00+01:00"
+      "title": "GTA 6, blånisser og en forferdelig trener",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
@@ -164,8 +164,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Dyrekiropraktoren",
-      "date": "2026-11-24T06:00:00+01:00"
+      "title": "Den viktige mobbingen",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lives helsereise",
-      "date": "2026-11-30T06:00:00+01:00"
+      "title": "Slaget om slaget",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ytre høyre kan komme i regjering i Spania",
-      "date": "2026-11-30T05:59:00+01:00"
+      "title": "Bekymret for unges paracetbruk",
+      "date": "2026-12-01T05:59:00+01:00"
     }
   },
   {
@@ -1017,8 +1017,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kvile augo - med Marie Tveiten",
-      "date": "2026-11-25T06:00:00+01:00"
+      "title": "Goro - med Gunn Marit Nisja",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "–Om du dør, jeg gaver deg opp! ",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Jenta med den snakkende fitta",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
@@ -1462,8 +1462,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Elon Musks Starlink: Går Norge i en felle?",
-      "date": "2026-11-30T05:59:00+01:00"
+      "title": "Gambling på nett: Jakten på kasinokongen",
+      "date": "2026-12-01T05:59:00+01:00"
     }
   },
   {
@@ -1531,8 +1531,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Frps “umulige budsjettkutt”",
-      "date": "2026-11-30T08:00:00+01:00"
+      "title": "Regjeringen stanser ikke gruvesalg",
+      "date": "2026-12-01T08:00:00+01:00"
     }
   },
   {
@@ -2182,8 +2182,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Panelet: Datingkonsept og robotkjæreste",
-      "date": "2026-11-29T06:00:00+01:00"
+      "title": "Kurt Nilsen: Sammen igjen",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
