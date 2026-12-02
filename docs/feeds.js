@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Hjernen lurer deg syk",
-      "date": "2026-11-30T06:00:00+01:00"
+      "title": "Forskningsfronten: Tryna på isen?",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {
@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Budsjett-nei fra MDG",
-      "date": "2026-11-30T19:00:00+01:00"
+      "title": "Nobel-strid i Arbeiderpartiet",
+      "date": "2026-12-01T19:00:00+01:00"
     }
   },
   {
@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jenny Jenssen",
-      "date": "2026-11-30T13:15:00+01:00"
+      "title": "Jens Harald Eliassen",
+      "date": "2026-12-01T13:11:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "KI blir mattegeni",
-      "date": "2026-11-30T13:00:00+01:00"
+      "title": "Kvardagsliv til lyden av bomber",
+      "date": "2026-12-01T14:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Slaget om slaget",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Orgelstjerne på besøk",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Bekymret for unges paracetbruk",
-      "date": "2026-12-01T05:59:00+01:00"
+      "title": "Dette er de rikeste i landet",
+      "date": "2026-12-02T05:59:00+01:00"
     }
   },
   {
@@ -901,8 +901,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vold og våpen i skolen: Hvordan får vi kontroll?",
-      "date": "2026-11-26T16:56:00+01:00"
+      "title": "Budsjettkaos: Kan tvinge Støre til å gå",
+      "date": "2026-12-01T16:20:00+01:00"
     }
   },
   {
@@ -967,8 +967,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Babyfabrikken (1): Hemmeligheten",
-      "date": "2026-11-25T06:00:00+01:00"
+      "title": "Babyfabrikken (2): Skrekkens hus",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {
@@ -1017,8 +1017,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Goro - med Gunn Marit Nisja",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Julesyndrom- med Ann Helen Kolås Ingebrigtsen",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {
@@ -1059,8 +1059,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "På hjertet: Smågodtsmell",
-      "date": "2026-11-30T05:00:00+01:00"
+      "title": "Når bør du slå opp med en venn? ",
+      "date": "2026-12-02T05:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jenta med den snakkende fitta",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Hulkegråt i taxi",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {
@@ -1462,8 +1462,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Gambling på nett: Jakten på kasinokongen",
-      "date": "2026-12-01T05:59:00+01:00"
+      "title": "Fra fredshåp til folkemord: Dette er Myanmar-saken",
+      "date": "2026-12-02T05:59:00+01:00"
     }
   },
   {
@@ -1531,8 +1531,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Regjeringen stanser ikke gruvesalg",
-      "date": "2026-12-01T08:00:00+01:00"
+      "title": "Bråk om Nobels fredspris",
+      "date": "2026-12-02T08:00:00+01:00"
     }
   },
   {
@@ -1745,8 +1745,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Anna er pick me ",
-      "date": "2026-11-30T06:00:00+01:00"
+      "title": "Finn Gledes julekalender",
+      "date": "2026-12-01T06:00:00+01:00"
     }
   },
   {
@@ -1872,8 +1872,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "God sportsånd er for tapere",
-      "date": "2026-11-25T06:00:00+01:00"
+      "title": "Unghingster med morrabrød",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {
@@ -2214,8 +2214,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Martha ber om hjelp",
-      "date": "2026-11-25T06:00:00+01:00"
+      "title": "–  Jeg var sint i tre uker",
+      "date": "2026-12-02T06:00:00+01:00"
     }
   },
   {

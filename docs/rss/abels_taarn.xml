@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:09:53 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:56:45 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Forskningsfronten: Tryna på isen?</title>
+      <description><![CDATA[Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>30:07</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
     <item>
       <title>Forskningsfronten: Hjernen lurer deg syk</title>
       <description><![CDATA[Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit]]></description>
@@ -96,15 +105,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <itunes:duration>57:27</itunes:duration>
       <pubDate>Fri, 13 Nov 2026 06:01:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/ss-3OrQElyfFRJ5HZCCPEQNaX4mhJ9qt47rwNCUwycDg.jpg"/>
-    </item>
-    <item>
-      <title>Tårnet: KI-spørretime 1:2 - Skapelsen</title>
-      <description><![CDATA[Kremen av norsk KI-kompetanse er samlet i TO timer for å besvare lytternes spørsmål om den samfunnsomveltende, nye teknologien.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/22e3d97f-1486-4fb1-b399-b5fefad1a571_72805d47-725b-4e0b-afcb-80dbeac5fe78_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/22e3d97f-1486-4fb1-b399-b5fefad1a571_72805d47-725b-4e0b-afcb-80dbeac5fe78_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:20</itunes:duration>
-      <pubDate>Fri, 13 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/AtHLis9dbE8oXykpzf9drAH71d9MRcXFxVQ0r601YIAA.jpg"/>
     </item>
   </channel>
 </rss>
