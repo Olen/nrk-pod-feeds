@@ -8,10 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:22:27 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:28:43 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Vi må snakke om julekalendere</title>
+      <description><![CDATA[Hva er Norges beste julekalender på TV? I dag skal vi avgjøre det, og vi trenger din stemme!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/b08ae3fc-1ba8-4749-89bd-7187d1231a03_60f60424-c657-43cc-aa85-97e516459b04_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/b08ae3fc-1ba8-4749-89bd-7187d1231a03_60f60424-c657-43cc-aa85-97e516459b04_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>43:57</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/GXtB1gJ_vpIssbLIsccNZww9DwrQ3aoHB5jnqJ5wSFCQ.jpg"/>
+    </item>
+    <item>
+      <title>Vi skal arrangere verdens beste luciatog</title>
+      <description><![CDATA[I dag kommer vi med store nyheter! Vi skal nemlig arrangere et spesielt luciatog, og vi vil ha deg med på reisen!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:04</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MRcbSK51DxPaTqJSS2BU4gFYsyGGYSggQ1-w-3NOY2lA.jpg"/>
+    </item>
     <item>
       <title>Velkommen til «Secret santa»</title>
       <description><![CDATA[Vår hemmelige nissekonkurranse er tilbake! Skjønner du hvem som skjuler seg bak hintene, kan du vinne en P3morgen-kopp fylt med julegodt. Bli med på gjettingen!]]></description>
@@ -83,24 +101,6 @@
       <itunes:duration>43:39</itunes:duration>
       <pubDate>Thu, 19 Nov 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/DGQ6qIsHCjqmWQ1CN8TC5QOfKFSrrL0Ii4AyIjFe4UTw.jpg"/>
-    </item>
-    <item>
-      <title>2013-spesial!</title>
-      <description><![CDATA[Etter 13 års ventetid er GTA 6 endelig rett rundt hjørnet! Vi feirer ved å mimre tilbake til hvordan verden så ut i 2013! Det blir 2013-bangers og gjenhør med ikoniske øyeblikk! Do the harlem shake!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/4a3ee344-8dda-443a-a62f-5bcbe0f42487_e9c13ccf-7c0c-4ce0-bd44-ced0a229a353_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/4a3ee344-8dda-443a-a62f-5bcbe0f42487_e9c13ccf-7c0c-4ce0-bd44-ced0a229a353_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>42:45</itunes:duration>
-      <pubDate>Wed, 18 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Jmruuzbc_bZWeNOmbq0hIQ7MKKVh5GYNAtdfi2P-ibxw.jpg"/>
-    </item>
-    <item>
-      <title>Vi har fått GTA-dilla</title>
-      <description><![CDATA[Alt vi tenker på er GTA! Det finnes variant av Norge i rollespillet GTA Norge, der finnes kriminalitet i GTA stil, men også ekte mennesker som driver et lite bilverksted, vi må høre mer!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/cea163f4-8991-4dbf-b2c8-258e681b6003_cc474bb6-48f9-49c2-8d5f-46ae7694345f_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/cea163f4-8991-4dbf-b2c8-258e681b6003_cc474bb6-48f9-49c2-8d5f-46ae7694345f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:28</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GBIi36Iplk1Htq4TJlhZRAClX3UB7tCguETndL-JEf0A.jpg"/>
     </item>
   </channel>
 </rss>

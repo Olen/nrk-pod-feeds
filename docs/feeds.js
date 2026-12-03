@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nobel-strid i Arbeiderpartiet",
-      "date": "2026-12-01T19:00:00+01:00"
+      "title": "AP vraker Nobelkomiteens leder",
+      "date": "2026-12-02T19:00:00+01:00"
     }
   },
   {
@@ -293,8 +293,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Drømmen om gallamiddag",
-      "date": "2026-11-26T06:00:00+01:00"
+      "title": "Er jeg rasist og homofob?",
+      "date": "2026-12-03T06:00:00+01:00"
     }
   },
   {
@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jens Harald Eliassen",
-      "date": "2026-12-01T13:11:00+01:00"
+      "title": "Herbjørg Wassmo",
+      "date": "2026-12-02T12:15:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kvardagsliv til lyden av bomber",
-      "date": "2026-12-01T14:00:00+01:00"
+      "title": "Nytt håp for bukspyttkjertelkreft",
+      "date": "2026-12-02T13:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Orgelstjerne på besøk",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "Bestemors fingre lukter gammelt fett",
+      "date": "2026-12-03T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Dette er de rikeste i landet",
-      "date": "2026-12-02T05:59:00+01:00"
+      "title": "Hvem blir leder av Nobelkomiteen?",
+      "date": "2026-12-03T06:06:00+01:00"
     }
   },
   {
@@ -1046,8 +1046,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lydboka: «Søsterklokkene»: Søsterklokkene: Kjærligheten skulle samme vei (35/63)",
-      "date": "2026-11-26T06:22:00+01:00"
+      "title": "Lydboka: «Søsterklokkene»: Søsterklokkene: Der gråsørpen flyter (50/63)",
+      "date": "2026-12-03T06:16:00+01:00"
     }
   },
   {
@@ -1072,8 +1072,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trusefest",
-      "date": "2026-11-26T06:00:00+01:00"
+      "title": "Sotteseng og babystemme",
+      "date": "2026-12-03T06:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hulkegråt i taxi",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "Hvem spanderer neste runde?",
+      "date": "2026-12-03T06:00:00+01:00"
     }
   },
   {
@@ -1462,8 +1462,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fra fredshåp til folkemord: Dette er Myanmar-saken",
-      "date": "2026-12-02T05:59:00+01:00"
+      "title": "Fra billigklær til drap: Arbeidere i opprør",
+      "date": "2026-12-03T05:59:00+01:00"
     }
   },
   {
@@ -1491,8 +1491,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Velkommen til «Secret santa»",
-      "date": "2026-11-30T10:00:00+01:00"
+      "title": "Vi må snakke om julekalendere",
+      "date": "2026-12-03T10:00:00+01:00"
     }
   },
   {
@@ -1531,8 +1531,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Bråk om Nobels fredspris",
-      "date": "2026-12-02T08:00:00+01:00"
+      "title": "Flørter Mette Frederiksen med høyreekstreme konspirasjonsteorier?",
+      "date": "2026-12-03T08:00:00+01:00"
     }
   },
   {
@@ -2182,8 +2182,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kurt Nilsen: Sammen igjen",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Agnete Husebye: Frivillig barnløs",
+      "date": "2026-12-03T06:00:00+01:00"
     }
   },
   {
