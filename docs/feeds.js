@@ -177,8 +177,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Karl Ove Knausgård - Livet kan være uforsonlig",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Pedro Carmona-Alvarez- Den siste valsen",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "AP vraker Nobelkomiteens leder",
-      "date": "2026-12-02T19:00:00+01:00"
+      "title": "Trump om Nobelbråket",
+      "date": "2026-12-03T19:00:00+01:00"
     }
   },
   {
@@ -272,8 +272,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vi må snakke om Epstein (unntatt Mette-Marit)",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Kopi-konsulentene",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Herbjørg Wassmo",
-      "date": "2026-12-02T12:15:00+01:00"
+      "title": "Trond Moi",
+      "date": "2026-12-03T13:30:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nytt håp for bukspyttkjertelkreft",
-      "date": "2026-12-02T13:00:00+01:00"
+      "title": "Trumps USA: Hei hå, nå er det pynt igjen!",
+      "date": "2026-12-03T13:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Bestemors fingre lukter gammelt fett",
-      "date": "2026-12-03T06:00:00+01:00"
+      "title": "Ronnys julecocktail",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hvem blir leder av Nobelkomiteen?",
-      "date": "2026-12-03T06:06:00+01:00"
+      "title": "Vil ha slutt på KI-kundeservice",
+      "date": "2026-12-04T06:02:00+01:00"
     }
   },
   {
@@ -901,8 +901,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Budsjettkaos: Kan tvinge Støre til å gå",
-      "date": "2026-12-01T16:20:00+01:00"
+      "title": "Nobelkaoset: – Klønete og uprofesjonelt ",
+      "date": "2026-12-03T15:38:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hvem spanderer neste runde?",
-      "date": "2026-12-03T06:00:00+01:00"
+      "title": "Fuck gentle parenting!",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
@@ -1462,8 +1462,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fra billigklær til drap: Arbeidere i opprør",
-      "date": "2026-12-03T05:59:00+01:00"
+      "title": "Villmarksgåten gransket: Ble barna sviktet?",
+      "date": "2026-12-04T05:59:00+01:00"
     }
   },
   {
@@ -1531,8 +1531,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Flørter Mette Frederiksen med høyreekstreme konspirasjonsteorier?",
-      "date": "2026-12-03T08:00:00+01:00"
+      "title": "Blir MDG urettferdig behandlet?",
+      "date": "2026-12-04T08:00:00+01:00"
     }
   },
   {
@@ -1745,8 +1745,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Finn Gledes julekalender",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Hvem er mest dra-til-tryne?",
+      "date": "2026-12-03T06:00:00+01:00"
     }
   },
   {
@@ -1885,8 +1885,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "En kveld på MONS",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Nåtida i fortida er framtida",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
@@ -2227,8 +2227,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Spania: Kan ytre høyre vinne på boligkrisa",
-      "date": "2026-11-27T06:00:00+01:00"
+      "title": "Hvem overtar verdens mest umulige jobb?",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
