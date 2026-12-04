@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Tryna på isen?",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "Tårnet: Kan man drikke for mye vann?",
+      "date": "2026-12-04T06:00:00+01:00"
     }
   },
   {
@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "GTA 6, blånisser og en forferdelig trener",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Jule-starterpack, squishies og gave til crushet",
+      "date": "2026-12-04T12:00:00+01:00"
     }
   },
   {
@@ -479,8 +479,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vikingtidsmuseet, julefeiring og arkitekturopprør",
-      "date": "2026-11-27T08:00:00+01:00"
+      "title": "Nobel-komitéen,  strømmetall og årets nyord",
+      "date": "2026-12-04T09:00:00+01:00"
     }
   },
   {
@@ -1491,8 +1491,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vi må snakke om julekalendere",
-      "date": "2026-12-03T10:00:00+01:00"
+      "title": "Årets første hemmelige nisse avsløres!",
+      "date": "2026-12-04T10:00:00+01:00"
     }
   },
   {
@@ -1592,8 +1592,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kim blir vanlig: Sønnen",
-      "date": "2026-11-21T06:02:00+01:00"
+      "title": "Kommer: I feil familie",
+      "date": "2026-12-04T12:00:00+01:00"
     }
   },
   {
@@ -2256,8 +2256,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Norges historie:  Vikingtid og dansketid",
-      "date": "2026-11-27T12:00:00+01:00"
+      "title": "Norges historie: Lyset kommer (3:4)",
+      "date": "2026-12-04T12:00:00+01:00"
     }
   },
   {
