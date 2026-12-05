@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ronnys julecocktail",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "«Frohe Weihnachten»",
+      "date": "2026-12-05T06:00:00+01:00"
     }
   },
   {
@@ -1390,8 +1390,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Woke jul",
-      "date": "2026-11-28T06:00:00+01:00"
+      "title": "Høyre om!",
+      "date": "2026-12-05T06:00:00+01:00"
     }
   },
   {
@@ -1592,8 +1592,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kommer: I feil familie",
-      "date": "2026-12-04T12:00:00+01:00"
+      "title": "I feil familie: Det største sviket (3:3)",
+      "date": "2026-12-05T06:02:00+01:00"
     }
   },
   {
@@ -2124,8 +2124,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Leopold II (3:6)",
-      "date": "2026-11-28T06:00:00+01:00"
+      "title": "Leopold II (4:6)",
+      "date": "2026-12-05T06:00:00+01:00"
     }
   },
   {

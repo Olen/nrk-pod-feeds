@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:19:36 +0000</lastBuildDate>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:38:54 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg.jpg"/>
+    <item>
+      <title>Leopold II (4:6)</title>
+      <description><![CDATA[En misjonær vil se på Leopolds såkalte humanitære prosjekt, idet den skruppelløse kongen har begynt å lukte virkelig store penger.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/b4e157b1-987c-457e-9c13-1c78f436135f_914e688b-b713-4186-a7e6-b2122b3978ec_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/tyrann/b4e157b1-987c-457e-9c13-1c78f436135f_914e688b-b713-4186-a7e6-b2122b3978ec_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:57</itunes:duration>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg"/>
+    </item>
     <item>
       <title>Leopold II (3:6)</title>
       <description><![CDATA[Mens Stanley erobrer Kongo for kongen, overbeviser Leopold verdens stormakter om at han er i landet for å beskytte de innfødte.
@@ -104,15 +113,6 @@ The Trial of Macías in Equatorial Guinea: The Story of a Dictatorship - Alejand
       <enclosure url="https://podkast.nrk.no/fil/tyrann/53b206c6-868a-4867-b206-c6868a586754_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>31:57</itunes:duration>
       <pubDate>Sat, 05 Sep 2026 06:03:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/W5bM4maq2U-OwYgLuQhlOQcHq6RPZ4MOSRa3TsfvGtOg.jpg"/>
-    </item>
-    <item>
-      <title>Gaddafi (3:5)</title>
-      <description><![CDATA[Gaddafi har store vyer for Libya. Hele samfunnet skal rives opp med roten og omformes. Men hvorfor må man alltid forhandle om alt?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/5a3ceae2-8aa8-4924-bcea-e28aa8492487_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/tyrann/5a3ceae2-8aa8-4924-bcea-e28aa8492487_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>32:28</itunes:duration>
-      <pubDate>Sat, 05 Sep 2026 06:02:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/W5bM4maq2U-OwYgLuQhlOQcHq6RPZ4MOSRa3TsfvGtOg.jpg"/>
     </item>
   </channel>
