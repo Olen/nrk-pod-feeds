@@ -1203,7 +1203,9 @@
         "description": "Pulserende lyddrama fra innsiden av en AMK-sentral. \n",
         "image": "https://gfx.nrk.no/0MSWD7b9o0xYmKjC7QG70gVwO8ng-3b_k5MezUB6i-DQ.jpg",
         "season": null,
-        "enabled": false
+        "enabled": false,
+        "ignore": true,
+        "hidden": true
     },
     {
         "id": "nokke_for_seg_sjoel",
