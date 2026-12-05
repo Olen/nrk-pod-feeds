@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tårnet: Kan man drikke for mye vann?",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "Forskningsfronten: Er nettbanken din i fare?",
+      "date": "2026-12-05T06:00:00+01:00"
     }
   },
   {
@@ -1093,8 +1093,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Torbjørn Røe Isaksen / Andrea Berntzen / Jon Ranes",
-      "date": "2026-11-28T13:15:00+01:00"
+      "title": "Thomas Numme / Javad El Bakali / Anna Nor Sørensen",
+      "date": "2026-12-05T13:00:00+01:00"
     }
   },
   {
@@ -1368,10 +1368,8 @@ const feeds = [
     "image": "https://gfx.nrk.no/0MSWD7b9o0xYmKjC7QG70gVwO8ng-3b_k5MezUB6i-DQ.jpg",
     "season": null,
     "enabled": false,
-    "last_episode": {
-      "title": "Puster pasienten? (1:6)",
-      "date": "2025-02-19T06:00:00+01:00"
-    }
+    "ignore": true,
+    "hidden": true
   },
   {
     "id": "nokke_for_seg_sjoel",
@@ -2145,8 +2143,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ei varm jakke før jul",
-      "date": "2026-11-28T15:00:00+01:00"
+      "title": "Hedda Foss Fives offentlige oppgjør",
+      "date": "2026-12-05T14:00:00+01:00"
     }
   },
   {
