@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "«Frohe Weihnachten»",
-      "date": "2026-12-05T06:00:00+01:00"
+      "title": "Søndag hos Nelvik",
+      "date": "2026-12-06T06:00:00+01:00"
     }
   },
   {
@@ -2180,8 +2180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Agnete Husebye: Frivillig barnløs",
-      "date": "2026-12-03T06:00:00+01:00"
+      "title": "Panelet: Datingbrems og rottesafari",
+      "date": "2026-12-06T06:00:00+01:00"
     }
   },
   {
