@@ -82,8 +82,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fordel å tape mot England?",
-      "date": "2026-11-30T12:48:00+01:00"
+      "title": "- Dette bør gi EM-plass!",
+      "date": "2026-12-06T23:49:00+01:00"
     }
   },
   {
