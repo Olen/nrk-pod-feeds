@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Er nettbanken din i fare?",
-      "date": "2026-12-05T06:00:00+01:00"
+      "title": "Forskningsfronten: Unge har mindre sex",
+      "date": "2026-12-07T06:00:00+01:00"
     }
   },
   {
@@ -69,8 +69,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Matmøbler",
-      "date": "2026-11-30T06:00:00+01:00"
+      "title": "Historiens største selvmord ",
+      "date": "2026-12-07T06:00:00+01:00"
     }
   },
   {
@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trond Moi",
-      "date": "2026-12-03T13:30:00+01:00"
+      "title": "Levi Henriksen",
+      "date": "2026-12-07T13:30:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trumps USA: Hei hå, nå er det pynt igjen!",
-      "date": "2026-12-03T13:00:00+01:00"
+      "title": "Jeg ser hvor du er, alltid",
+      "date": "2026-12-07T13:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Søndag hos Nelvik",
-      "date": "2026-12-06T06:00:00+01:00"
+      "title": "Isbading av julesang",
+      "date": "2026-12-07T06:00:00+01:00"
     }
   },
   {
@@ -823,8 +823,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vedstabler",
-      "date": "2026-11-30T06:00:00+01:00"
+      "title": "Flymat",
+      "date": "2026-12-07T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vil ha slutt på KI-kundeservice",
-      "date": "2026-12-04T06:02:00+01:00"
+      "title": "Budsjettkaos på Stortinget: Må Støre gå?",
+      "date": "2026-12-07T05:59:00+01:00"
     }
   },
   {
@@ -901,8 +901,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nobelkaoset: – Klønete og uprofesjonelt ",
-      "date": "2026-12-03T15:38:00+01:00"
+      "title": "Statsbudsjettet reddet: Var dette verdt kaoset?",
+      "date": "2026-12-07T15:25:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Villmarksgåten gransket: Ble barna sviktet?",
-      "date": "2026-12-04T05:59:00+01:00"
+      "title": "Avslørt: Skjønnhetsbransjens farlige skyggeside",
+      "date": "2026-12-07T05:59:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Årets første hemmelige nisse avsløres!",
-      "date": "2026-12-04T10:00:00+01:00"
+      "title": "Vi har besøk av Kjell fra «Olsenbanden Jr.»",
+      "date": "2026-12-07T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Blir MDG urettferdig behandlet?",
-      "date": "2026-12-04T08:00:00+01:00"
+      "title": "Kva gjer MDG no?",
+      "date": "2026-12-07T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hvem er mest dra-til-tryne?",
-      "date": "2026-12-03T06:00:00+01:00"
+      "title": "Markus synger uten ironi",
+      "date": "2026-12-07T06:00:00+01:00"
     }
   },
   {
@@ -2101,8 +2101,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Surfing",
-      "date": "2026-11-30T06:00:00+01:00"
+      "title": " Stalking",
+      "date": "2026-12-07T06:00:00+01:00"
     }
   },
   {
