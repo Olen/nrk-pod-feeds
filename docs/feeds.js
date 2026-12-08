@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jule-starterpack, squishies og gave til crushet",
-      "date": "2026-12-04T12:00:00+01:00"
+      "title": "Lekevenn, deprimert kjæreste og «I år au»-lekene",
+      "date": "2026-12-08T06:00:00+01:00"
     }
   },
   {
@@ -164,8 +164,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Den viktige mobbingen",
-      "date": "2026-12-01T06:00:00+01:00"
+      "title": "Det uglamorøse swingerslivet",
+      "date": "2026-12-08T06:00:00+01:00"
     }
   },
   {
@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Levi Henriksen",
-      "date": "2026-12-07T13:30:00+01:00"
+      "title": "Trude Drevland",
+      "date": "2026-12-08T16:00:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jeg ser hvor du er, alltid",
-      "date": "2026-12-07T13:00:00+01:00"
+      "title": "Hvordan løfte kvinnefotballen?",
+      "date": "2026-12-08T13:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Isbading av julesang",
-      "date": "2026-12-07T06:00:00+01:00"
+      "title": "Kverker vi dorullnissen nå?",
+      "date": "2026-12-08T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Budsjettkaos på Stortinget: Må Støre gå?",
-      "date": "2026-12-07T05:59:00+01:00"
+      "title": "Nå blir det likere tilgang på abort i hele landet",
+      "date": "2026-12-08T05:59:00+01:00"
     }
   },
   {
@@ -914,8 +914,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Mitt spesielle 2026: Sigbjørn Skåden",
-      "date": "2026-11-30T06:05:00+01:00"
+      "title": "Mitt indre kompass: Samuel Massie",
+      "date": "2026-12-04T06:06:00+01:00"
     }
   },
   {
@@ -1017,8 +1017,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Julesyndrom- med Ann Helen Kolås Ingebrigtsen",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "Jolegåva - med Marie Tveiten",
+      "date": "2026-12-08T06:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fuck gentle parenting!",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "- Man driter ikke på byen",
+      "date": "2026-12-08T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Avslørt: Skjønnhetsbransjens farlige skyggeside",
-      "date": "2026-12-07T05:59:00+01:00"
+      "title": "Støres hodepine: Krisen som nesten felte ham",
+      "date": "2026-12-08T05:59:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vi har besøk av Kjell fra «Olsenbanden Jr.»",
-      "date": "2026-12-07T10:00:00+01:00"
+      "title": " Mannen bak «skal vi dele»",
+      "date": "2026-12-08T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kva gjer MDG no?",
-      "date": "2026-12-07T08:00:00+01:00"
+      "title": "Budsjettsirkus?",
+      "date": "2026-12-08T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Markus synger uten ironi",
-      "date": "2026-12-07T06:00:00+01:00"
+      "title": "- Ikke si «casa kaos»",
+      "date": "2026-12-08T14:03:00+01:00"
     }
   },
   {
@@ -1855,7 +1855,7 @@ const feeds = [
     "description": "Noen låter setter dypere spor. Artistene våre forteller om musikken de er mest stolt av – den som endret livet og karrieren.",
     "image": "https://gfx.nrk.no/VRXWIsafdxLtlNKk4mVP1wPiEkPqWZlyAEXSpGduJv0A.jpg",
     "season": null,
-    "enabled": true,
+    "enabled": false,
     "last_episode": {
       "title": "2. Arif Murakami «Alene»",
       "date": "2026-11-08T06:01:00+01:00"
@@ -2180,8 +2180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Panelet: Datingbrems og rottesafari",
-      "date": "2026-12-06T06:00:00+01:00"
+      "title": "Sanna Sarromaa: Runde to",
+      "date": "2026-12-08T06:00:00+01:00"
     }
   },
   {
