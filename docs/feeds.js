@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kan ende i regjeringskrise",
-      "date": "2026-12-04T19:00:00+01:00"
+      "title": "Kraftig kritikk",
+      "date": "2026-12-07T19:00:00+01:00"
     }
   },
   {
