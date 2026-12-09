@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trude Drevland",
-      "date": "2026-12-08T16:00:00+01:00"
+      "title": "Tone Damli",
+      "date": "2026-12-09T13:30:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hvordan løfte kvinnefotballen?",
-      "date": "2026-12-08T13:00:00+01:00"
+      "title": "Prisvinner på kant med stormaktene",
+      "date": "2026-12-09T12:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kverker vi dorullnissen nå?",
-      "date": "2026-12-08T06:00:00+01:00"
+      "title": "En magisk onsdag",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nå blir det likere tilgang på abort i hele landet",
-      "date": "2026-12-08T05:59:00+01:00"
+      "title": "Får makt i Tyskland for første gang siden andre verdenskrig",
+      "date": "2026-12-09T05:59:00+01:00"
     }
   },
   {
@@ -967,8 +967,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Babyfabrikken (2): Skrekkens hus",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "Sadistdrapet i Florida",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
@@ -1017,8 +1017,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jolegåva - med Marie Tveiten",
-      "date": "2026-12-08T06:00:00+01:00"
+      "title": "Spor - med Lena Lindahl",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
@@ -1059,8 +1059,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Når bør du slå opp med en venn? ",
-      "date": "2026-12-02T05:00:00+01:00"
+      "title": "Har du kjipe svigerforeldre?",
+      "date": "2026-12-09T05:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "- Man driter ikke på byen",
-      "date": "2026-12-08T06:00:00+01:00"
+      "title": "Leve lenge? Bli nazist! ",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Støres hodepine: Krisen som nesten felte ham",
-      "date": "2026-12-08T05:59:00+01:00"
+      "title": "Nytt verdskart: Har vi blitt «lurt» i 500 år?",
+      "date": "2026-12-09T05:59:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": " Mannen bak «skal vi dele»",
-      "date": "2026-12-08T10:00:00+01:00"
+      "title": "«Jul i Svingen» var forut for sin tid!",
+      "date": "2026-12-09T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Budsjettsirkus?",
-      "date": "2026-12-08T08:00:00+01:00"
+      "title": "Frps kyrkjekutt",
+      "date": "2026-12-09T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "- Ikke si «casa kaos»",
-      "date": "2026-12-08T14:03:00+01:00"
+      "title": "Får åpna gaver",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
@@ -1870,8 +1870,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Unghingster med morrabrød",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "Who let the dogs out?",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
@@ -2212,8 +2212,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "–  Jeg var sint i tre uker",
-      "date": "2026-12-02T06:00:00+01:00"
+      "title": "En bønn til rumpehullet ",
+      "date": "2026-12-09T06:00:00+01:00"
     }
   },
   {
