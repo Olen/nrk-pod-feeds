@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kraftig kritikk",
-      "date": "2026-12-07T19:00:00+01:00"
+      "title": "Ytre høyre-partiet AfD får regjeringsmakt i Sachsen-Anhalt",
+      "date": "2026-12-08T19:00:00+01:00"
     }
   },
   {
