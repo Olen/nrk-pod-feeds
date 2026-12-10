@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ytre høyre-partiet AfD får regjeringsmakt i Sachsen-Anhalt",
-      "date": "2026-12-08T19:00:00+01:00"
+      "title": "Venstre vil ha kunnskapsministeren på banen",
+      "date": "2026-12-09T19:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "En magisk onsdag",
-      "date": "2026-12-09T06:00:00+01:00"
+      "title": "Gratulerer med dagen, Live!",
+      "date": "2026-12-10T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Får makt i Tyskland for første gang siden andre verdenskrig",
-      "date": "2026-12-09T05:59:00+01:00"
+      "title": "Kan være over for Benjamin Netanyahu",
+      "date": "2026-12-10T05:59:00+01:00"
     }
   },
   {
@@ -1046,8 +1046,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lydboka: «Søsterklokkene»: Søsterklokkene: Der gråsørpen flyter (50/63)",
-      "date": "2026-12-03T06:16:00+01:00"
+      "title": "Lydboka: «Søsterklokkene»: Søsterklokkene: Soloppgangen (63/63)",
+      "date": "2026-12-10T06:13:00+01:00"
     }
   },
   {
@@ -1072,8 +1072,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Sotteseng og babystemme",
-      "date": "2026-12-03T06:00:00+01:00"
+      "title": "Få på pumpet!",
+      "date": "2026-12-10T06:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Leve lenge? Bli nazist! ",
-      "date": "2026-12-09T06:00:00+01:00"
+      "title": "Flaue ting å kjøpe i butikken",
+      "date": "2026-12-10T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nytt verdskart: Har vi blitt «lurt» i 500 år?",
-      "date": "2026-12-09T05:59:00+01:00"
+      "title": "Filmen «Naza»: Eit politisk jordskjelv i Israel",
+      "date": "2026-12-10T05:59:00+01:00"
     }
   },
   {
@@ -1711,8 +1711,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fire venner og en telefon på telttur",
-      "date": "2026-11-26T06:00:00+01:00"
+      "title": "En liten førjulsbonus",
+      "date": "2026-12-10T06:00:00+01:00"
     }
   },
   {
@@ -2180,8 +2180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Sanna Sarromaa: Runde to",
-      "date": "2026-12-08T06:00:00+01:00"
+      "title": "Sofie Nilsen: Å date som en mann",
+      "date": "2026-12-10T06:00:00+01:00"
     }
   },
   {
