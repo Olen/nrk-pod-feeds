@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Unge har mindre sex",
-      "date": "2026-12-07T06:00:00+01:00"
+      "title": "Tårnet: Kan du tenke deg frisk?",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lekevenn, deprimert kjæreste og «I år au»-lekene",
-      "date": "2026-12-08T06:00:00+01:00"
+      "title": "Filmkveld: Vi ser Love Actually sammen ",
+      "date": "2026-12-11T12:00:00+01:00"
     }
   },
   {
@@ -177,8 +177,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Pedro Carmona-Alvarez- Den siste valsen",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "Sigbjørn Skåden-Planterhaug er hjemme",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -272,8 +272,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kopi-konsulentene",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "Statsbudsjett i Blåfjell",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -479,8 +479,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nobel-komitéen,  strømmetall og årets nyord",
-      "date": "2026-12-04T09:00:00+01:00"
+      "title": "Nynorsk, musikk og upassende klesvalg",
+      "date": "2026-12-11T08:30:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Gratulerer med dagen, Live!",
-      "date": "2026-12-10T06:00:00+01:00"
+      "title": "Dorullnissedommen",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kan være over for Benjamin Netanyahu",
-      "date": "2026-12-10T05:59:00+01:00"
+      "title": "Brann i Trondheim Spektrum: Hørte ikke brannalarmen",
+      "date": "2026-12-11T08:30:00+01:00"
     }
   },
   {
@@ -1093,8 +1093,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Thomas Numme / Javad El Bakali / Anna Nor Sørensen",
-      "date": "2026-12-05T13:00:00+01:00"
+      "title": "Kollektiv vs. kjæreste",
+      "date": "2026-12-11T15:45:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Flaue ting å kjøpe i butikken",
-      "date": "2026-12-10T06:00:00+01:00"
+      "title": "Gruppepress funker!",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Filmen «Naza»: Eit politisk jordskjelv i Israel",
-      "date": "2026-12-10T05:59:00+01:00"
+      "title": "Varslet mot Elizabeth Holmes: Blir vi lurt igjen?",
+      "date": "2026-12-11T05:59:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Pornhub wrapped",
-      "date": "2026-12-10T10:00:00+01:00"
+      "title": "Verdens mest inkluderende Luciatog!",
+      "date": "2026-12-11T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nobelkomiteens selvskading?",
-      "date": "2026-12-10T08:00:00+01:00"
+      "title": "En halv million for å returnere til Syria? ",
+      "date": "2026-12-11T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "To skitne julenisser ",
-      "date": "2026-12-10T06:00:00+01:00"
+      "title": "Markus intervjuer Nadia Hasnaoui",
+      "date": "2026-12-11T14:03:00+01:00"
     }
   },
   {
@@ -1883,8 +1883,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nåtida i fortida er framtida",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "Kæm feis - sier mye om norsk språk",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -2225,8 +2225,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hvem overtar verdens mest umulige jobb?",
-      "date": "2026-12-04T06:00:00+01:00"
+      "title": "Nobels fredspris - og hva så?",
+      "date": "2026-12-11T06:00:00+01:00"
     }
   },
   {
@@ -2254,8 +2254,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Norges historie: Lyset kommer (3:4)",
-      "date": "2026-12-04T12:00:00+01:00"
+      "title": "Norges historie:  Norge - en uventet suksess (4:4)",
+      "date": "2026-12-11T11:00:00+01:00"
     }
   },
   {
