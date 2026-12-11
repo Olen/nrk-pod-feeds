@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Venstre vil ha kunnskapsministeren på banen",
-      "date": "2026-12-09T19:00:00+01:00"
+      "title": "Nobels fredspris delt ut i dag",
+      "date": "2026-12-10T19:00:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Prisvinner på kant med stormaktene",
-      "date": "2026-12-09T12:00:00+01:00"
+      "title": "Trumps USA: Raknar det no?",
+      "date": "2026-12-10T13:00:00+01:00"
     }
   },
   {
@@ -901,8 +901,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Statsbudsjettet reddet: Var dette verdt kaoset?",
-      "date": "2026-12-07T15:25:00+01:00"
+      "title": "Fra miniparti til maktfaktor: Hva er Rødts oppskrift?",
+      "date": "2026-12-10T15:50:00+01:00"
     }
   },
   {
@@ -978,7 +978,7 @@ const feeds = [
     "description": "Kork gir deg musikk for alle stemninger og anledninger.",
     "image": "https://gfx.nrk.no/bUxGv0Sq_Vx0torVqM5tBQ5Rf_EaqOj4iTCVOAsJQaBg.jpg",
     "season": null,
-    "enabled": true,
+    "enabled": false,
     "last_episode": {
       "title": "Jul med Kork: I'll Be Home For Christmas",
       "date": "2026-11-10T16:15:00+01:00"
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "«Jul i Svingen» var forut for sin tid!",
-      "date": "2026-12-09T10:00:00+01:00"
+      "title": "Pornhub wrapped",
+      "date": "2026-12-10T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Frps kyrkjekutt",
-      "date": "2026-12-09T08:00:00+01:00"
+      "title": "Nobelkomiteens selvskading?",
+      "date": "2026-12-10T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Får åpna gaver",
-      "date": "2026-12-09T06:00:00+01:00"
+      "title": "To skitne julenisser ",
+      "date": "2026-12-10T06:00:00+01:00"
     }
   },
   {
