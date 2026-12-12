@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:38:54 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:40:12 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg.jpg"/>
+    <item>
+      <title>Leopold II (5:6)</title>
+      <description><![CDATA[Kongen insisterer på at alt går godt i Kongo, mens gummiarbeiderne hans tvinges til slavearbeid, eller bli lemlestet - eller drept.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/e47533dd-e38d-4ad4-abda-a69f923fd60e_e776af44-12fa-405e-9ea4-ee2d6efeda26_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/tyrann/e47533dd-e38d-4ad4-abda-a69f923fd60e_e776af44-12fa-405e-9ea4-ee2d6efeda26_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:07</itunes:duration>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg"/>
+    </item>
     <item>
       <title>Leopold II (4:6)</title>
       <description><![CDATA[En misjonær vil se på Leopolds såkalte humanitære prosjekt, idet den skruppelløse kongen har begynt å lukte virkelig store penger.]]></description>
@@ -104,15 +113,6 @@ The Trial of Macías in Equatorial Guinea: The Story of a Dictatorship - Alejand
       <enclosure url="https://podkast.nrk.no/fil/tyrann/6e6f9e1c-2d4e-44c1-af9e-1c2d4e74c1a0_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>46:45</itunes:duration>
       <pubDate>Sat, 05 Sep 2026 06:04:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/W5bM4maq2U-OwYgLuQhlOQcHq6RPZ4MOSRa3TsfvGtOg.jpg"/>
-    </item>
-    <item>
-      <title>Gaddafi (4:5)</title>
-      <description><![CDATA[Opprørske naboland, afrikanske diktatorer og internasjonale terrorister – alle kan bli hjulpet av Gaddafis oljepenger og militser.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/53b206c6-868a-4867-b206-c6868a586754_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/tyrann/53b206c6-868a-4867-b206-c6868a586754_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:57</itunes:duration>
-      <pubDate>Sat, 05 Sep 2026 06:03:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/W5bM4maq2U-OwYgLuQhlOQcHq6RPZ4MOSRa3TsfvGtOg.jpg"/>
     </item>
   </channel>

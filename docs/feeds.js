@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nobels fredspris delt ut i dag",
-      "date": "2026-12-10T19:00:00+01:00"
+      "title": "Fortsatt overnatting ved koranskoler",
+      "date": "2026-12-11T19:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Dorullnissedommen",
-      "date": "2026-12-11T06:00:00+01:00"
+      "title": "Litt av ett år",
+      "date": "2026-12-12T06:00:00+01:00"
     }
   },
   {
@@ -1388,8 +1388,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Høyre om!",
-      "date": "2026-12-05T06:00:00+01:00"
+      "title": "Aktivistenes uke",
+      "date": "2026-12-12T06:00:00+01:00"
     }
   },
   {
@@ -2122,8 +2122,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Leopold II (4:6)",
-      "date": "2026-12-05T06:00:00+01:00"
+      "title": "Leopold II (5:6)",
+      "date": "2026-12-12T06:00:00+01:00"
     }
   },
   {
