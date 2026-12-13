@@ -1093,8 +1093,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kollektiv vs. kjæreste",
-      "date": "2026-12-11T15:45:00+01:00"
+      "title": "Mia Hundvin / Henrik Fladseth / Kristin Jess Rodin",
+      "date": "2026-12-12T12:55:00+01:00"
     }
   },
   {
@@ -2143,8 +2143,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hedda Foss Fives offentlige oppgjør",
-      "date": "2026-12-05T14:00:00+01:00"
+      "title": "Vedum i denim",
+      "date": "2026-12-12T15:00:00+01:00"
     }
   },
   {
