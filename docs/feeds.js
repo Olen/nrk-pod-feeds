@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Litt av ett år",
-      "date": "2026-12-12T06:00:00+01:00"
+      "title": "Vi ringer Saint Lucia!",
+      "date": "2026-12-13T06:00:00+01:00"
     }
   },
   {
@@ -2180,8 +2180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Sofie Nilsen: Å date som en mann",
-      "date": "2026-12-10T06:00:00+01:00"
+      "title": "Panelet: KI-kjæreste og nyttårstrend",
+      "date": "2026-12-13T06:00:00+01:00"
     }
   },
   {
