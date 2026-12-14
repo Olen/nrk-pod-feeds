@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Brann i Trondheim Spektrum: Hørte ikke brannalarmen",
-      "date": "2026-12-11T08:30:00+01:00"
+      "title": "Dødstallene stiger etter jordskjelv i Kina",
+      "date": "2026-12-14T05:59:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Varslet mot Elizabeth Holmes: Blir vi lurt igjen?",
-      "date": "2026-12-11T05:59:00+01:00"
+      "title": "Kreftvaksinen: Har forskerne klart det umulige?",
+      "date": "2026-12-14T05:59:00+01:00"
     }
   },
   {
