@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tårnet: Kan du tenke deg frisk?",
-      "date": "2026-12-11T06:00:00+01:00"
+      "title": "Forskningsfronten: Stoler du på roboter?",
+      "date": "2026-12-14T06:00:00+01:00"
     }
   },
   {
@@ -69,8 +69,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Historiens største selvmord ",
-      "date": "2026-12-07T06:00:00+01:00"
+      "title": "En flytende tenketank",
+      "date": "2026-12-14T06:00:00+01:00"
     }
   },
   {
@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fortsatt overnatting ved koranskoler",
-      "date": "2026-12-11T19:00:00+01:00"
+      "title": "Fryktkultur på norske restaurantkjøkken",
+      "date": "2026-12-14T19:00:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trumps USA: Raknar det no?",
-      "date": "2026-12-10T13:00:00+01:00"
+      "title": "Iskanten sett fra naturen",
+      "date": "2026-12-14T13:30:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vi ringer Saint Lucia!",
-      "date": "2026-12-13T06:00:00+01:00"
+      "title": "Hjemme alene-vorspiel",
+      "date": "2026-12-14T06:00:00+01:00"
     }
   },
   {
@@ -823,8 +823,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Flymat",
-      "date": "2026-12-07T06:00:00+01:00"
+      "title": "Nys",
+      "date": "2026-12-14T06:00:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Verdens mest inkluderende Luciatog!",
-      "date": "2026-12-11T10:00:00+01:00"
+      "title": "Reisen hjem til jul er litt magisk!",
+      "date": "2026-12-14T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "En halv million for å returnere til Syria? ",
-      "date": "2026-12-11T08:00:00+01:00"
+      "title": "Strømstøtte til bedrifter?",
+      "date": "2026-12-14T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Markus intervjuer Nadia Hasnaoui",
-      "date": "2026-12-11T14:03:00+01:00"
+      "title": "Sesongens dumfette er...",
+      "date": "2026-12-14T06:00:00+01:00"
     }
   },
   {
@@ -2101,8 +2101,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": " Stalking",
-      "date": "2026-12-07T06:00:00+01:00"
+      "title": "Blekingegadebanden",
+      "date": "2026-12-14T06:00:00+01:00"
     }
   },
   {

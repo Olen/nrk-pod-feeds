@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:58:08 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:28:04 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Forskningsfronten: Stoler du på roboter?</title>
+      <description><![CDATA[Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>27:48</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
     <item>
       <title>Tårnet: Kan du tenke deg frisk?</title>
       <description><![CDATA[Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
@@ -97,15 +106,6 @@ Lurer du på de merkeligste ting og tang? Få svar fra Abels Tårns allvitende e
       <itunes:duration>57:15</itunes:duration>
       <pubDate>Mon, 23 Nov 2026 20:48:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/uXcEIhhEo-Qyhgz2HULQXQbidazCjbsQa4Ybnnfp4HLg.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Sliten av å bruke KI?</title>
-      <description><![CDATA[Du er ikke alene. Dessuten, mystisk mattebok er dekodet. Og elefanter lærer oss noe nytt]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dd14940d-0f1d-4ec7-8d58-b4023ec10fd5_2ce40289-f8f2-4e89-b055-4f5fc4fa1a67_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dd14940d-0f1d-4ec7-8d58-b4023ec10fd5_2ce40289-f8f2-4e89-b055-4f5fc4fa1a67_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:21</itunes:duration>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
     </item>
   </channel>
 </rss>
