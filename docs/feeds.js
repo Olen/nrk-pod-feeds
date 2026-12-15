@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Filmkveld: Vi ser Love Actually sammen ",
-      "date": "2026-12-11T12:00:00+01:00"
+      "title": "Jule-rizz, guttevenner og misforstått humor",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
@@ -164,8 +164,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Det uglamorøse swingerslivet",
-      "date": "2026-12-08T06:00:00+01:00"
+      "title": "Emils fortid som camgirl",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Iskanten sett fra naturen",
-      "date": "2026-12-14T13:30:00+01:00"
+      "title": "Kostbare meninger",
+      "date": "2026-12-15T13:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hjemme alene-vorspiel",
-      "date": "2026-12-14T06:00:00+01:00"
+      "title": "Hallo, noro!",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Dødstallene stiger etter jordskjelv i Kina",
-      "date": "2026-12-14T05:59:00+01:00"
+      "title": "Regjeringen får kritikk for flyktningforslag",
+      "date": "2026-12-15T05:59:00+01:00"
     }
   },
   {
@@ -901,8 +901,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fra miniparti til maktfaktor: Hva er Rødts oppskrift?",
-      "date": "2026-12-10T15:50:00+01:00"
+      "title": "Skole, bøker og politikk: Hvor er det greit å bruke KI? ",
+      "date": "2026-12-15T16:47:00+01:00"
     }
   },
   {
@@ -1017,8 +1017,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Spor - med Lena Lindahl",
-      "date": "2026-12-09T06:00:00+01:00"
+      "title": "Tenker på deg - med Stein Midtlund",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Gruppepress funker!",
-      "date": "2026-12-11T06:00:00+01:00"
+      "title": "Fotsopp eller vanlig tåfis?",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kreftvaksinen: Har forskerne klart det umulige?",
-      "date": "2026-12-14T05:59:00+01:00"
+      "title": "Den nye supermakten: Har vi undervurdert Kina?",
+      "date": "2026-12-15T05:59:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Reisen hjem til jul er litt magisk!",
-      "date": "2026-12-14T10:00:00+01:00"
+      "title": "Er Henning et rasshøl?",
+      "date": "2026-12-15T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Strømstøtte til bedrifter?",
-      "date": "2026-12-14T08:00:00+01:00"
+      "title": "Forbode å flytte til Fredrikstad!",
+      "date": "2026-12-15T08:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Sesongens dumfette er...",
-      "date": "2026-12-14T06:00:00+01:00"
+      "title": "Jakten på julefingeren - finale",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
@@ -2180,8 +2180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Panelet: KI-kjæreste og nyttårstrend",
-      "date": "2026-12-13T06:00:00+01:00"
+      "title": "Kirsti Bergstø: Alternativ familie?",
+      "date": "2026-12-15T06:00:00+01:00"
     }
   },
   {
