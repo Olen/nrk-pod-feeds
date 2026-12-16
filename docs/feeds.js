@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Stoler du på roboter?",
-      "date": "2026-12-14T06:00:00+01:00"
+      "title": "Forskningsfronten: Rudolfs bløff er avslørt",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fryktkultur på norske restaurantkjøkken",
-      "date": "2026-12-14T19:00:00+01:00"
+      "title": "Ny politisk meningsmåling",
+      "date": "2026-12-15T19:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hallo, noro!",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Spiselige hjemmelagde gaver",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Regjeringen får kritikk for flyktningforslag",
-      "date": "2026-12-15T05:59:00+01:00"
+      "title": "Ansatt i grensepolitiet tiltalt for drap på Alex Pretti",
+      "date": "2026-12-16T05:59:00+01:00"
     }
   },
   {
@@ -1017,8 +1017,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tenker på deg - med Stein Midtlund",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Grøt - med Lia Ciobanu Andresen",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
@@ -1059,8 +1059,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Har du kjipe svigerforeldre?",
-      "date": "2026-12-09T05:00:00+01:00"
+      "title": "Svigers: Lytterspørsmål (2:2)",
+      "date": "2026-12-16T05:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Fotsopp eller vanlig tåfis?",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Runking på nakenspa",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Den nye supermakten: Har vi undervurdert Kina?",
-      "date": "2026-12-15T05:59:00+01:00"
+      "title": "70-talets «Dune»: Kaoset som endra filmverda",
+      "date": "2026-12-16T05:59:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forbode å flytte til Fredrikstad!",
-      "date": "2026-12-15T08:00:00+01:00"
+      "title": "Må Vedum gå?",
+      "date": "2026-12-16T08:00:00+01:00"
     }
   },
   {
@@ -1870,8 +1870,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Who let the dogs out?",
-      "date": "2026-12-09T06:00:00+01:00"
+      "title": "Håndball-EM for dummies",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
@@ -2212,8 +2212,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "En bønn til rumpehullet ",
-      "date": "2026-12-09T06:00:00+01:00"
+      "title": "Høne å plukke med Hanna Martine",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
