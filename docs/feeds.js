@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ny politisk meningsmåling",
-      "date": "2026-12-15T19:00:00+01:00"
+      "title": "Alvorlig lekkasje i Oslo",
+      "date": "2026-12-16T19:00:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kostbare meninger",
-      "date": "2026-12-15T13:00:00+01:00"
+      "title": "Hummer og manerar",
+      "date": "2026-12-16T14:00:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Er Henning et rasshøl?",
-      "date": "2026-12-15T10:00:00+01:00"
+      "title": "Skitne penger til veldedighet",
+      "date": "2026-12-16T10:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jakten på julefingeren - finale",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Smæsj eller bæsj: gavekort?",
+      "date": "2026-12-16T06:00:00+01:00"
     }
   },
   {
