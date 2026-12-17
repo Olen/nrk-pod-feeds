@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Alvorlig lekkasje i Oslo",
-      "date": "2026-12-16T19:00:00+01:00"
+      "title": "Støre vil bli størst",
+      "date": "2026-12-17T19:00:00+01:00"
     }
   },
   {
@@ -901,8 +901,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Skole, bøker og politikk: Hvor er det greit å bruke KI? ",
-      "date": "2026-12-15T16:47:00+01:00"
+      "title": "Hvor er Jens Stoltenberg? – Veldig fraværende ",
+      "date": "2026-12-17T17:13:00+01:00"
     }
   },
   {
