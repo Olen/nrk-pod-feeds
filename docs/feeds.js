@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Spiselige hjemmelagde gaver",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "Live får orgelkjeft",
+      "date": "2026-12-17T06:00:00+01:00"
     }
   },
   {
@@ -776,7 +776,7 @@ const feeds = [
     "description": "Risstinin li tjielgga vuojno masi ájggu. Le gus A4-iellem buoremus viessomvuohke, jali ij la huoman nav buorre gåk gullu? Se i NRK TV.",
     "image": "https://gfx.nrk.no/aH3TL2yGw09vT1w8uDJAxQArgFZdqaSpMc2n-SN6SKwQ.jpg",
     "season": null,
-    "enabled": true,
+    "enabled": false,
     "last_episode": {
       "title": "Dån gatjáda –  mij vásstedip!",
       "date": "2026-11-17T06:00:00+01:00"
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ansatt i grensepolitiet tiltalt for drap på Alex Pretti",
-      "date": "2026-12-16T05:59:00+01:00"
+      "title": "Mann alvorlig skadd etter at kokende vann sto opp fra bakken",
+      "date": "2026-12-17T05:59:00+01:00"
     }
   },
   {
@@ -1046,8 +1046,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lydboka: «Søsterklokkene»: Søsterklokkene: Soloppgangen (63/63)",
-      "date": "2026-12-10T06:13:00+01:00"
+      "title": "Leseklubben: «Søsterklokkene» med Anne Lindmo: – Jeg gråt så hardt (6:6)",
+      "date": "2026-12-17T06:01:00+01:00"
     }
   },
   {
@@ -1072,8 +1072,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Få på pumpet!",
-      "date": "2026-12-10T06:00:00+01:00"
+      "title": "Antikk dong på avveie",
+      "date": "2026-12-17T06:00:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Runking på nakenspa",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "Ræva julegaver",
+      "date": "2026-12-17T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "70-talets «Dune»: Kaoset som endra filmverda",
-      "date": "2026-12-16T05:59:00+01:00"
+      "title": "Havet sluker hjemlandet: Hvem tar ansvar?",
+      "date": "2026-12-17T05:59:00+01:00"
     }
   },
   {
@@ -1529,8 +1529,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Må Vedum gå?",
-      "date": "2026-12-16T08:00:00+01:00"
+      "title": "Støre oppsummerer høsten",
+      "date": "2026-12-17T08:00:00+01:00"
     }
   },
   {
@@ -2180,8 +2180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kirsti Bergstø: Alternativ familie?",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Wanda Mashadi: Prioritere dating?",
+      "date": "2026-12-17T06:00:00+01:00"
     }
   },
   {
