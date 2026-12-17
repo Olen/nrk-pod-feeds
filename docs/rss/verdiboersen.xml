@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:58:57 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 11:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:23:44 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    <item>
+      <title>Der tanker møtes:  Vi blir kvalt av regler</title>
+      <description><![CDATA[Stadig flere regler, systemer og byråkrati gjør oss utslitte og ulykkelige, hevder tysk stjernesosiolog.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/86df9398-a221-4125-a616-00c5ba1ba88e_a2c77f4a-cbd7-4d7b-ad71-1e112e5d3817_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/86df9398-a221-4125-a616-00c5ba1ba88e_a2c77f4a-cbd7-4d7b-ad71-1e112e5d3817_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:42</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
     <item>
       <title>Norges historie:  Norge - en uventet suksess (4:4)</title>
       <description><![CDATA[Hvorfor  blir Norge i stadig kåret som verdens mest velstående og demokratiske land?
@@ -97,16 +106,6 @@ ansvaret ikke er oppfunnet, sier historiker.]]></description>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/cd2517ad-9d65-40eb-8a3d-c89005eac7ca_b28ee8a6-1ea1-4972-8625-92344ed99ab0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>21:05</itunes:duration>
       <pubDate>Tue, 27 Oct 2026 14:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
-    </item>
-    <item>
-      <title>Der tanker møtes: Lærdommer  fra 8. april 1940</title>
-      <description><![CDATA[8.april 1940 var en ganske vanlig dag i Norge. Hva kan vi lære av det?
-Et bidrag  til P2s beredskapsdag]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/14f4fab9-fdba-4bcf-aa0f-ed7a0415f97b_78466f20-1116-4f2a-b13e-95434845a952_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/14f4fab9-fdba-4bcf-aa0f-ed7a0415f97b_78466f20-1116-4f2a-b13e-95434845a952_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>09:03</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     </item>
   </channel>

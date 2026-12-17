@@ -330,8 +330,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tone Damli",
-      "date": "2026-12-09T13:30:00+01:00"
+      "title": "Ingar Helge Gimle",
+      "date": "2026-12-17T13:23:00+01:00"
     }
   },
   {
@@ -359,8 +359,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hummer og manerar",
-      "date": "2026-12-16T14:00:00+01:00"
+      "title": "Trumps USA: Mye på spill",
+      "date": "2026-12-17T14:00:00+01:00"
     }
   },
   {
@@ -1489,8 +1489,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Skitne penger til veldedighet",
-      "date": "2026-12-16T10:00:00+01:00"
+      "title": "Skuffende gleder",
+      "date": "2026-12-17T10:00:00+01:00"
     }
   },
   {
@@ -1743,8 +1743,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Smæsj eller bæsj: gavekort?",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "Årets beste vitser ",
+      "date": "2026-12-17T06:00:00+01:00"
     }
   },
   {
@@ -2254,8 +2254,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Norges historie:  Norge - en uventet suksess (4:4)",
-      "date": "2026-12-11T11:00:00+01:00"
+      "title": "Der tanker møtes:  Vi blir kvalt av regler",
+      "date": "2026-12-17T12:00:00+01:00"
     }
   },
   {
