@@ -649,10 +649,10 @@ const feeds = [
     "description": "Sterke historier fra norsk virkelighet. Fortalt av de som opplevde dem. Dokumentarer om hendelser som har gjort inntrykk.",
     "image": "https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwcVmADfwGq0tbeWeecSLORw.jpg",
     "season": null,
-    "enabled": false,
+    "enabled": true,
     "last_episode": {
-      "title": "Bueskytteren: Kniver i Hyttegata (2:2)",
-      "date": "2026-10-03T06:02:00+02:00"
+      "title": "Kommer i NRK Radio: Den drapsdømte sjubarnsmoren",
+      "date": "2026-12-18T08:30:00+01:00"
     }
   },
   {
@@ -1756,8 +1756,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Årets beste vitser ",
-      "date": "2026-12-17T06:00:00+01:00"
+      "title": "Markus intervjuer Per Christian Ellefsen ",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {

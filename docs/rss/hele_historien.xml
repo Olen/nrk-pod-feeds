@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 03 Oct 2026 06:29:53 +0000</lastBuildDate>
-    <pubDate>Sat, 03 Oct 2026 06:02:00 +0200</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:41:00 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg"/>
+    <item>
+      <title>Kommer i NRK Radio: Den drapsdømte sjubarnsmoren</title>
+      <description><![CDATA[Når drapsalarmen går i Kristiansand, får Julia sjokk. Hun kan ikke fatte at moren hennes er den siktede. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/b0702e22-70ce-4a44-b09b-9dc1652a9411_677af849-eb64-4483-8c7b-8a9c5b0b1d2d_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/b0702e22-70ce-4a44-b09b-9dc1652a9411_677af849-eb64-4483-8c7b-8a9c5b0b1d2d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:29</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA.jpg"/>
+    </item>
     <item>
       <title>Bueskytteren: Kniver i Hyttegata (2:2)</title>
       <description><![CDATA[Mens politiet jakter i gatene, skjuler angriperen seg i et boligstrøk. Han er bevæpnet med kniver og bryter seg inn i flere hus.]]></description>
@@ -92,15 +101,6 @@
       <itunes:duration>43:16</itunes:duration>
       <pubDate>Fri, 10 Jul 2026 00:22:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/ECSFuC9TaM3F2VbJONgiNwRcBznq9PsPFhtwsKkGrCvw.jpg"/>
-    </item>
-    <item>
-      <title>22. juli: De pårørende (7:8)</title>
-      <description><![CDATA[Terrordagen 22. juli frykter tusenvis av mennesker hva som har skjedd med noen de er glade i. Dette er historien til en mamma med to sønner på Utøya. Det er fortellingen om ei jente som dro fra søsteren rett før skytingen startet.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/c81b3650-3306-4ee6-90f7-65cad8dc7762_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/hele_historien/c81b3650-3306-4ee6-90f7-65cad8dc7762_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>42:00</itunes:duration>
-      <pubDate>Fri, 10 Jul 2026 00:19:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RNuON8inpf_LoeI5as3fQAUkRZggJr88AZcSbooEUUeA.jpg"/>
     </item>
   </channel>
 </rss>
