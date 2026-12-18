@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:01:05 +0000</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:13:53 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Tårnet: Jul på jul på Tøyen</title>
+      <description><![CDATA[Bli med på ekte julemirakler når Tårnet feirer jul på TO ulike steder på Tøyen!
+Riktig god jul til alle våre lyttere og deltakere!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/6e1cb294-6f95-41c2-8503-448aea776a8c_fce83aa5-7e24-42d7-8bad-74bdca74ad09_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/6e1cb294-6f95-41c2-8503-448aea776a8c_fce83aa5-7e24-42d7-8bad-74bdca74ad09_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:10:32</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ReBFZ5E5DkkJ09NjCpVB0wqleefs5WkomrpCVOwvwXSg.jpg"/>
+    </item>
     <item>
       <title>Forskningsfronten: Rudolfs bløff er avslørt</title>
       <description><![CDATA[Reinsdyret er ikke den du tror. Multiversteori kan løse nissens problem. Og enkel fysikk gir solide pepperkakehus ]]></description>
@@ -96,16 +106,6 @@ Lurer du på de merkeligste ting og tang? Få svar fra Abels Tårns allvitende e
       <itunes:duration>57:36</itunes:duration>
       <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/luDQ4VMJ1FAD4h2V3Pt_0QmKh9ocqbP9vWyzqPMCOopw.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Billig strøm til deg</title>
-      <description><![CDATA[Tidevann er energikilden. Dessuten, Alzheimer delvis kurert hos mus. Og derfor fenger GTA-vold 
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/c6bce591-ab54-4f19-b720-eb544a281b7f_57010c1c-17a7-4453-a7a7-ea125927f8e8_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/c6bce591-ab54-4f19-b720-eb544a281b7f_57010c1c-17a7-4453-a7a7-ea125927f8e8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>26:42</itunes:duration>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
     </item>
   </channel>
 </rss>

@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Rudolfs bløff er avslørt",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "Tårnet: Jul på jul på Tøyen",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -177,8 +177,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Sigbjørn Skåden-Planterhaug er hjemme",
-      "date": "2026-12-11T06:00:00+01:00"
+      "title": "Aasne Linnestå-Jeg er ikke ferdig med Rjukan",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -272,8 +272,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Statsbudsjett i Blåfjell",
-      "date": "2026-12-11T06:00:00+01:00"
+      "title": "Bon appétit, fittetryne!",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -757,8 +757,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Live får orgelkjeft",
-      "date": "2026-12-17T06:00:00+01:00"
+      "title": "Nå er det kaos!",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Mann alvorlig skadd etter at kokende vann sto opp fra bakken",
-      "date": "2026-12-17T05:59:00+01:00"
+      "title": "Nå kan resten av Epstein-dokumentene komme ut",
+      "date": "2026-12-18T05:59:00+01:00"
     }
   },
   {
@@ -1180,8 +1180,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ræva julegaver",
-      "date": "2026-12-17T06:00:00+01:00"
+      "title": "Abu går full doomerism",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -1460,8 +1460,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Havet sluker hjemlandet: Hvem tar ansvar?",
-      "date": "2026-12-17T05:59:00+01:00"
+      "title": "Dommedag og dødsfall: Elitesekten i New York",
+      "date": "2026-12-18T05:59:00+01:00"
     }
   },
   {
@@ -1883,8 +1883,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kæm feis - sier mye om norsk språk",
-      "date": "2026-12-11T06:00:00+01:00"
+      "title": "Jenta mi i mørten",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
