@@ -220,6 +220,15 @@
         "enabled": true
     },
     {
+        "id": "dejpelistie",
+        "title": "De 10 siste fra Dejpelistie",
+        "name": "Dejpelistie",
+        "description": "Åarjelsaemiengïeleldh podde mesnie båeries mojhtesh, soptsesh jïh orre åssjalommesh pleentesuvvieh.",
+        "image": "https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uAKmtIR4Ant6MQpdmo9SgQQw.jpg",
+        "season": null,
+        "enabled": true
+    },
+    {
         "id": "delfi_og_dolfy",
         "title": "De 10 siste fra Delfi og Dolfy",
         "season": null,
@@ -1710,7 +1719,7 @@
         "description": "Partyprinser, gærninger og kranglefanter – kongeslekta er full av sinnssyke historier! Med Aslak Sira Myhre og Ole-Albert Rønning Nordby. ",
         "image": "https://gfx.nrk.no/pRLWD7pbrDraKe2wwujhmAGCOZ5YXvq62p9Ba4KqQtAw.jpg",
         "season": null,
-        "enabled": false
+        "enabled": true
     },
     {
         "id": "stroemwasenius",
