@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Støre vil bli størst",
-      "date": "2026-12-17T19:00:00+01:00"
+      "title": "Regjeringen ber kommunene vente med å behandle innsynskrav",
+      "date": "2026-12-18T19:00:00+01:00"
     }
   },
   {
