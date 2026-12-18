@@ -8,10 +8,91 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:13:53 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:20:37 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 09:08:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Spesiell relativitetsteori (5:12)</title>
+      <description><![CDATA[Om hvordan Einstein kom fram til relativitetsteorien, om samtidighet og om klokker som sakkes og lengder som trekkes sammen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/b2095884-7514-4955-9f17-c196ea8845e9_c48b17cd-271e-4ebc-89cb-b05ddc2c61e8_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/b2095884-7514-4955-9f17-c196ea8845e9_c48b17cd-271e-4ebc-89cb-b05ddc2c61e8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>44:10</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:08:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Appendix, episode 4 - Filosofene (4.2 : 12)</title>
+      <description><![CDATA[Ekstramateriale: Hva diskuterte Einstein og vennene i Det Olympiske Akademi?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/37e0ce83-0098-425c-b196-c1687d1b60e3_5e12eeab-2eda-4ad3-bee7-3fdf4a5bb955_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/37e0ce83-0098-425c-b196-c1687d1b60e3_5e12eeab-2eda-4ad3-bee7-3fdf4a5bb955_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>19:59</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:07:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Patentslaven (4:12)</title>
+      <description><![CDATA[Einstein har flytta til Bern og gifter seg med Mileva. Han jobber på patentkontoret, men på si driver han med fysikk. Blant annet med et viktig arbeid om Brownske bevegelser , et arbeid som overbeviser mange om at atomets eksistens.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/bba7f496-da45-4ef1-8bc6-d49ea737b412_45c62864-76f8-4b14-8c26-9a9f666c847a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/bba7f496-da45-4ef1-8bc6-d49ea737b412_45c62864-76f8-4b14-8c26-9a9f666c847a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>28:42</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:06:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: De grunnleggende bestanddeler (3:12)</title>
+      <description><![CDATA[På universitet stryker Einstein i fysikk. Samtidig utvikles forholdet til Mileva, og de får en datter ingen visste om. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/c32274de-305c-42cf-973a-350e49a174f5_afb5b1be-3169-4375-b370-ba7861c49c68_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/c32274de-305c-42cf-973a-350e49a174f5_afb5b1be-3169-4375-b370-ba7861c49c68_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:19</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:05:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Appendix, episode 2 - Fotonet (2.2: 12)</title>
+      <description><![CDATA[Ekstraepisode om Einsteins idé om fotonet - starten på kvantefysikken.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/97d801c5-a264-4402-95f4-be007ecbf051_63fe0884-e261-42c6-9a9c-9a653fd1f397_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/97d801c5-a264-4402-95f4-be007ecbf051_63fe0884-e261-42c6-9a9c-9a653fd1f397_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>21:28</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:04:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Brevet, kjærlighet og fotoelektrisk effekt (2:12)</title>
+      <description><![CDATA[Einstein hinter om fire banebrytende arbeider. I Zürich går forholdet til Marie dårlig, men en ny romanse lurer. Og hva er lys?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/b5f5ad97-cf42-434a-b6c3-74cc313d92bc_6d0f64d2-c70b-4c10-afdb-f3502e4dc870_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/b5f5ad97-cf42-434a-b6c3-74cc313d92bc_6d0f64d2-c70b-4c10-afdb-f3502e4dc870_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:09</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:03:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Appendix, episode 1 - Gud og Kant (1.2 : 12)</title>
+      <description><![CDATA[Om Einsteins religiøse vekkelse, ateisme og vitenskapelige oppvåkning. Og hva han lærte av Immanuel Kant - 13 år gammel.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/9c1a3925-c711-48e0-b3a2-0915b30e128b_fef7e85d-4dcd-4831-99b1-b06d3fe2d44f_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9c1a3925-c711-48e0-b3a2-0915b30e128b_fef7e85d-4dcd-4831-99b1-b06d3fe2d44f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>16:41</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:02:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: Å ri på en lysbølge - Oppvekst (1:12)</title>
+      <description><![CDATA[Historisk episode om Einsteins barndom og oppvekst, og om ideen han fikk som 16-åring som skulle lede til relativitetsteorien.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/aa469c41-db68-471b-96ab-d1da8bf9eae2_013d6674-bb70-42bb-8199-e6a652aa2fa2_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa469c41-db68-471b-96ab-d1da8bf9eae2_013d6674-bb70-42bb-8199-e6a652aa2fa2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>37:29</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:01:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einstein - på sporet av den tøyde tid: En guide til serien</title>
+      <description><![CDATA[Kort introduksjon og oppskrift til hvordan du kan høre denne serien.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/3fcfa115-2183-4e3a-93a7-6d1187152c83_74a1731e-1585-4d8c-be44-255a6487ea58_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/3fcfa115-2183-4e3a-93a7-6d1187152c83_74a1731e-1585-4d8c-be44-255a6487ea58_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>03:17</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
     <item>
       <title>Tårnet: Jul på jul på Tøyen</title>
       <description><![CDATA[Bli med på ekte julemirakler når Tårnet feirer jul på TO ulike steder på Tøyen!
@@ -21,91 +102,6 @@ Riktig god jul til alle våre lyttere og deltakere!]]></description>
       <itunes:duration>01:10:32</itunes:duration>
       <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/ReBFZ5E5DkkJ09NjCpVB0wqleefs5WkomrpCVOwvwXSg.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Rudolfs bløff er avslørt</title>
-      <description><![CDATA[Reinsdyret er ikke den du tror. Multiversteori kan løse nissens problem. Og enkel fysikk gir solide pepperkakehus ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/65888cc6-81b1-451b-a9f3-b626ad8284fe_87619627-2d26-487e-8fbd-f4279047672b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:19</itunes:duration>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Stoler du på roboter?</title>
-      <description><![CDATA[Ja skremmende mye, i følge ny forskning. Dessuten, urinlukt kan redde deg. Og vi vet nå hva forskere oftest spør KI om]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/45a38732-7fb1-4390-8628-3bee02604040_f2620135-f2e1-4108-88af-2c13475322f9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>27:48</itunes:duration>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Tårnet: Kan du tenke deg frisk?</title>
-      <description><![CDATA[Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
-Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:32</itunes:duration>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PLybvsdtEaXsl6J_FaeBzQgNn_G7-LNQ2xqnJutzFpqQ.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Unge har mindre sex</title>
-      <description><![CDATA[Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm 
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>26:23</itunes:duration>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Er nettbanken din i fare?</title>
-      <description><![CDATA[KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:44</itunes:duration>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Tårnet: Kan man drikke for mye vann?</title>
-      <description><![CDATA[Hvor mye kan for mye være? 
-Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tårns allvitende ekspertise!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:29</itunes:duration>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/jnHgVEY4gOvugQBrrVWxBwbXJYf4FadvB_cji0bDmrgA.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Tryna på isen?</title>
-      <description><![CDATA[Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:07</itunes:duration>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Forskningsfronten: Hjernen kan lure deg syk</title>
-      <description><![CDATA[Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>28:11</itunes:duration>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Tårnet: Kan vin lukte kun drue?</title>
-      <description><![CDATA[Artig at drue er et anagram for edru, da...
-Lurer du på de merkeligste ting og tang? Få svar fra Abels Tårns allvitende eksperter!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/1e29cc05-9628-4d75-9fbd-1726fd455975_54c8ea58-c43c-496c-b70a-8045165490a4_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1e29cc05-9628-4d75-9fbd-1726fd455975_54c8ea58-c43c-496c-b70a-8045165490a4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:36</itunes:duration>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/luDQ4VMJ1FAD4h2V3Pt_0QmKh9ocqbP9vWyzqPMCOopw.jpg"/>
     </item>
   </channel>
 </rss>

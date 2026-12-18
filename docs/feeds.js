@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tårnet: Jul på jul på Tøyen",
-      "date": "2026-12-18T06:00:00+01:00"
+      "title": "Einstein - på sporet av den tøyde tid: Spesiell relativitetsteori (5:12)",
+      "date": "2026-12-18T09:08:00+01:00"
     }
   },
   {
@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jule-rizz, guttevenner og misforstått humor",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Dodraugen, sprøyteskrekk og Sades egentlige navn",
+      "date": "2026-12-18T12:00:00+01:00"
     }
   },
   {
@@ -253,6 +253,19 @@ const feeds = [
     "last_episode": {
       "title": "Politisk toppmøte",
       "date": "2026-11-26T22:05:00+01:00"
+    }
+  },
+  {
+    "id": "dejpelistie",
+    "title": "De 10 siste fra Dejpelistie",
+    "name": "Dejpelistie",
+    "description": "Åarjelsaemiengïeleldh podde mesnie båeries mojhtesh, soptsesh jïh orre åssjalommesh pleentesuvvieh.",
+    "image": "https://gfx.nrk.no/of2VmdYMCgm8-K1360X8uAKmtIR4Ant6MQpdmo9SgQQw.jpg",
+    "season": null,
+    "enabled": true,
+    "last_episode": {
+      "title": "Aejlegsbiejjie lea löövles",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -479,8 +492,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nynorsk, musikk og upassende klesvalg",
-      "date": "2026-12-11T08:30:00+01:00"
+      "title": "Stjernekokker, Harry Potter og 16-årsgrense i sosiale medier",
+      "date": "2026-12-18T08:00:00+01:00"
     }
   },
   {
@@ -914,8 +927,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Mitt indre kompass: Samuel Massie",
-      "date": "2026-12-04T06:06:00+01:00"
+      "title": "Mitt spesielle 2026: Sunniva Gylver",
+      "date": "2026-12-18T06:00:00+01:00"
     }
   },
   {
@@ -1489,8 +1502,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Skuffende gleder",
-      "date": "2026-12-17T10:00:00+01:00"
+      "title": "Ho-Ho-Haaland",
+      "date": "2026-12-18T10:00:00+01:00"
     }
   },
   {
@@ -1529,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Støre oppsummerer høsten",
-      "date": "2026-12-17T08:00:00+01:00"
+      "title": "Nytt gruvehåp i Kirkenes?",
+      "date": "2026-12-18T08:00:00+01:00"
     }
   },
   {
@@ -1930,10 +1943,10 @@ const feeds = [
     "description": "Partyprinser, gærninger og kranglefanter – kongeslekta er full av sinnssyke historier! Med Aslak Sira Myhre og Ole-Albert Rønning Nordby. ",
     "image": "https://gfx.nrk.no/pRLWD7pbrDraKe2wwujhmAGCOZ5YXvq62p9Ba4KqQtAw.jpg",
     "season": null,
-    "enabled": false,
+    "enabled": true,
     "last_episode": {
-      "title": "Kirkegården",
-      "date": "2026-09-07T06:00:00+02:00"
+      "title": "Ynglingene (2:2): Pyromanen",
+      "date": "2026-12-18T06:11:00+01:00"
     }
   },
   {
