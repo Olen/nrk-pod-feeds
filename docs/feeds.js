@@ -651,8 +651,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kommer i NRK Radio: Den drapsdømte sjubarnsmoren",
-      "date": "2026-12-18T08:30:00+01:00"
+      "title": "Den drapsdømte sjubarnsmoren: Undercover (2:2)",
+      "date": "2026-12-19T06:02:00+01:00"
     }
   },
   {
@@ -770,8 +770,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nå er det kaos!",
-      "date": "2026-12-18T06:00:00+01:00"
+      "title": "Hjem til Lives  jul",
+      "date": "2026-12-19T06:00:00+01:00"
     }
   },
   {
@@ -1401,8 +1401,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Aktivistenes uke",
-      "date": "2026-12-12T06:00:00+01:00"
+      "title": "Røde linjer",
+      "date": "2026-12-19T06:00:00+01:00"
     }
   },
   {
@@ -2135,8 +2135,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Leopold II (5:6)",
-      "date": "2026-12-12T06:00:00+01:00"
+      "title": "Leopold II (6:6)",
+      "date": "2026-12-19T06:00:00+01:00"
     }
   },
   {

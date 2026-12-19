@@ -8,10 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:41:00 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:15:41 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 06:02:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg"/>
+    <item>
+      <title>Den drapsdømte sjubarnsmoren: Undercover (2:2)</title>
+      <description><![CDATA[Elisabeth Aaslie får en ny venninne – Anna. Datteren Julia stusser litt, men har ingen anelse om Annas store hemmelighet.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/e80c62e5-b1ae-4ec2-9fe3-9f9770f8d382_c5efe3d1-499d-4fb8-b7fd-fb14daa04b64_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/e80c62e5-b1ae-4ec2-9fe3-9f9770f8d382_c5efe3d1-499d-4fb8-b7fd-fb14daa04b64_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>49:52</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:02:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA.jpg"/>
+    </item>
+    <item>
+      <title>Den drapsdømte sjubarnsmoren: Barndom (1:2)</title>
+      <description><![CDATA[Julia har en urolig oppvekst. Når moren treffer en ny mann, blir Julia raskt glad i ham. Men en dag kommer en sjokkerende telefon. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/32d314c7-2dd2-493b-a43e-79eabf5383d3_0e50b8fd-c9c0-488b-bda6-cbb21ae8d3a4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/32d314c7-2dd2-493b-a43e-79eabf5383d3_0e50b8fd-c9c0-488b-bda6-cbb21ae8d3a4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>39:33</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA.jpg"/>
+    </item>
     <item>
       <title>Kommer i NRK Radio: Den drapsdømte sjubarnsmoren</title>
       <description><![CDATA[Når drapsalarmen går i Kristiansand, får Julia sjokk. Hun kan ikke fatte at moren hennes er den siktede. ]]></description>
@@ -83,24 +101,6 @@
       <itunes:duration>31:09</itunes:duration>
       <pubDate>Sat, 25 Jul 2026 06:01:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/J3cP2QS5vY5g7vD1n3z8iAZ_DnND5B3MeJEPIXLUAo8Q.jpg"/>
-    </item>
-    <item>
-      <title>Terraskandalen: «Hestkukens» nei (1:2)</title>
-      <description><![CDATA[Finansmeglere frister kommunestyret med en spennende investering i USA. Flertallet vil satse enorme summer, men én sier nei: «Hestkuken».]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/27915607-8679-4116-9156-078679e1169b_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/hele_historien/27915607-8679-4116-9156-078679e1169b_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>32:03</itunes:duration>
-      <pubDate>Sat, 25 Jul 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/J3cP2QS5vY5g7vD1n3z8iAZ_DnND5B3MeJEPIXLUAo8Q.jpg"/>
-    </item>
-    <item>
-      <title>22. juli: Veien videre (8:8)</title>
-      <description><![CDATA[Etter terroren går folk i rosetog og det er landesorg for de 77 drepte. Men kan gjerningsmannen dømmes til fengsel for det grusomme han har gjort, eller trenger han psykiatrisk behandling?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/5ecb7df1-a10e-4a16-b85e-8ce8196ac530_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/hele_historien/5ecb7df1-a10e-4a16-b85e-8ce8196ac530_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:16</itunes:duration>
-      <pubDate>Fri, 10 Jul 2026 00:22:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ECSFuC9TaM3F2VbJONgiNwRcBznq9PsPFhtwsKkGrCvw.jpg"/>
     </item>
   </channel>
 </rss>
