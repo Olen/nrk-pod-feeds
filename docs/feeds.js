@@ -1106,8 +1106,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Mia Hundvin / Henrik Fladseth / Kristin Jess Rodin",
-      "date": "2026-12-12T12:55:00+01:00"
+      "title": "Høydepunkter fra 2025 - nr. 13",
+      "date": "2026-12-19T11:30:00+01:00"
     }
   },
   {
