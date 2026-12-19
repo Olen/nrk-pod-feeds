@@ -2156,8 +2156,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Vedum i denim",
-      "date": "2026-12-12T15:00:00+01:00"
+      "title": "Støre vil skjerme barna",
+      "date": "2026-12-19T14:00:00+01:00"
     }
   },
   {
