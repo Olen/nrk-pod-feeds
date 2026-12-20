@@ -770,8 +770,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hjem til Lives  jul",
-      "date": "2026-12-19T06:00:00+01:00"
+      "title": "Trolldeig og Zimmermann",
+      "date": "2026-12-20T06:00:00+01:00"
     }
   },
   {
@@ -2193,8 +2193,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Wanda Mashadi: Prioritere dating?",
-      "date": "2026-12-17T06:00:00+01:00"
+      "title": "Panelet: Tindertips og rumpemaske",
+      "date": "2026-12-20T06:00:00+01:00"
     }
   },
   {
