@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Einstein - på sporet av den tøyde tid: Spesiell relativitetsteori (5:12)",
-      "date": "2026-12-18T09:08:00+01:00"
+      "title": "Forskningsfronten: Troen på opiater",
+      "date": "2026-12-21T06:00:00+01:00"
     }
   },
   {
@@ -69,8 +69,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "En flytende tenketank",
-      "date": "2026-12-14T06:00:00+01:00"
+      "title": "Har vi mistet magefølelsen?",
+      "date": "2026-12-21T06:00:00+01:00"
     }
   },
   {
@@ -770,8 +770,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trolldeig og Zimmermann",
-      "date": "2026-12-20T06:00:00+01:00"
+      "title": "Finalekakenes kamp",
+      "date": "2026-12-21T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nys",
-      "date": "2026-12-14T06:00:00+01:00"
+      "title": "Når saksen begynner å gli gjennom papiret.",
+      "date": "2026-12-21T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nå kan resten av Epstein-dokumentene komme ut",
-      "date": "2026-12-18T05:59:00+01:00"
+      "title": "Slår alarm om gaver fra Temu",
+      "date": "2026-12-21T05:59:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Dommedag og dødsfall: Elitesekten i New York",
-      "date": "2026-12-18T05:59:00+01:00"
+      "title": "Artist piska i Iran: Slik trossa ho styret",
+      "date": "2026-12-21T05:59:00+01:00"
     }
   },
   {
@@ -2114,8 +2114,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Blekingegadebanden",
-      "date": "2026-12-14T06:00:00+01:00"
+      "title": "Tater",
+      "date": "2026-12-21T06:00:00+01:00"
     }
   },
   {
