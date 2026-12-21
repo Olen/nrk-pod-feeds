@@ -372,8 +372,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trumps USA: Mye på spill",
-      "date": "2026-12-17T14:00:00+01:00"
+      "title": "Korrespondentens år i Ukraina",
+      "date": "2026-12-21T14:00:00+01:00"
     }
   },
   {
@@ -1502,8 +1502,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Ho-Ho-Haaland",
-      "date": "2026-12-18T10:00:00+01:00"
+      "title": "Arin skjønner ikke adventskalenderen sin",
+      "date": "2026-12-21T09:05:00+01:00"
     }
   },
   {
@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nytt gruvehåp i Kirkenes?",
-      "date": "2026-12-18T08:00:00+01:00"
+      "title": "Kan Senterpartiet skifte side?",
+      "date": "2026-12-21T08:00:00+01:00"
     }
   },
   {
