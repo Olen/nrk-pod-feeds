@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Regjeringen ber kommunene vente med å behandle innsynskrav",
-      "date": "2026-12-18T19:00:00+01:00"
+      "title": "Endringer i regjeringen",
+      "date": "2026-12-21T19:00:00+01:00"
     }
   },
   {
