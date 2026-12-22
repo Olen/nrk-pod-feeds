@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Endringer i regjeringen",
-      "date": "2026-12-21T19:00:00+01:00"
+      "title": "Trump møter Eisenkot",
+      "date": "2026-12-22T19:00:00+01:00"
     }
   },
   {
@@ -927,8 +927,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Mitt spesielle 2026: Sunniva Gylver",
-      "date": "2026-12-18T06:00:00+01:00"
+      "title": "Mitt spesielle 2026: Elpida Stojcevska",
+      "date": "2026-12-22T12:45:00+01:00"
     }
   },
   {
@@ -1666,6 +1666,15 @@ const feeds = [
     "enabled": false,
     "ignore": true,
     "hidden": true
+  },
+  {
+    "id": "rets_oeyeblikk_hva_husker_du_best",
+    "title": "De 10 siste fra Årets øyeblikk: Hva husker du best?",
+    "name": "Årets øyeblikk: Hva husker du best?",
+    "description": "Sportsåret 2026 ble et av tidenes mest minnerike, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen – og litt til. ",
+    "image": "https://gfx.nrk.no/Af6kVnsMQIPKkzgTkMyFewdyaB5Woh_hVbAgwLA1rzlQ.jpg",
+    "season": null,
+    "enabled": false
   },
   {
     "id": "revolusjonen",
