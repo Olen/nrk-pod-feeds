@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Dodraugen, sprøyteskrekk og Sades egentlige navn",
-      "date": "2026-12-18T12:00:00+01:00"
+      "title": "Langtidsstekt grillpølse og romjul-starterpack",
+      "date": "2026-12-22T06:00:00+01:00"
     }
   },
   {
@@ -164,8 +164,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Emils fortid som camgirl",
-      "date": "2026-12-15T06:00:00+01:00"
+      "title": "Æsj",
+      "date": "2026-12-22T06:00:00+01:00"
     }
   },
   {
@@ -372,8 +372,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Korrespondentens år i Ukraina",
-      "date": "2026-12-21T14:00:00+01:00"
+      "title": "EU vil forby sleipe salgstriks",
+      "date": "2026-12-22T10:00:00+01:00"
     }
   },
   {
@@ -770,8 +770,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Finalekakenes kamp",
-      "date": "2026-12-21T06:00:00+01:00"
+      "title": "Lives orgelkonsert",
+      "date": "2026-12-22T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Slår alarm om gaver fra Temu",
-      "date": "2026-12-21T05:59:00+01:00"
+      "title": "Kvinner mer redde for invasjon enn menn",
+      "date": "2026-12-22T05:59:00+01:00"
     }
   },
   {
@@ -1030,8 +1030,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Grøt - med Lia Ciobanu Andresen",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "Juleminner - med Miriam Våga",
+      "date": "2026-12-22T06:00:00+01:00"
     }
   },
   {
@@ -1193,8 +1193,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Abu går full doomerism",
-      "date": "2026-12-18T06:00:00+01:00"
+      "title": "På besøk inni bestefar",
+      "date": "2026-12-22T06:00:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Artist piska i Iran: Slik trossa ho styret",
-      "date": "2026-12-21T05:59:00+01:00"
+      "title": "Historien om Anne-dukken: Slik ble vi livreddere",
+      "date": "2026-12-22T05:59:00+01:00"
     }
   },
   {
@@ -1502,8 +1502,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Arin skjønner ikke adventskalenderen sin",
-      "date": "2026-12-21T09:05:00+01:00"
+      "title": "Hennings russiske juletradisjon",
+      "date": "2026-12-22T09:05:00+01:00"
     }
   },
   {
@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kan Senterpartiet skifte side?",
-      "date": "2026-12-21T08:00:00+01:00"
+      "title": "Rødgrønn juleavslutning",
+      "date": "2026-12-22T08:00:00+01:00"
     }
   },
   {
@@ -2193,8 +2193,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Panelet: Tindertips og rumpemaske",
-      "date": "2026-12-20T06:00:00+01:00"
+      "title": "Sunniva Gylver: Å elske og å miste",
+      "date": "2026-12-22T06:00:00+01:00"
     }
   },
   {
