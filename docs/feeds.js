@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Troen på opiater",
-      "date": "2026-12-21T06:00:00+01:00"
+      "title": "Forskningsfronten: Vå julegave til deg",
+      "date": "2026-12-23T06:00:00+01:00"
     }
   },
   {
@@ -770,8 +770,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lives orgelkonsert",
-      "date": "2026-12-22T06:00:00+01:00"
+      "title": "Grøt og kåte gummibjørner",
+      "date": "2026-12-23T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kvinner mer redde for invasjon enn menn",
-      "date": "2026-12-22T05:59:00+01:00"
+      "title": "Slik blir juleværet",
+      "date": "2026-12-23T05:59:00+01:00"
     }
   },
   {
@@ -1030,8 +1030,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Juleminner - med Miriam Våga",
-      "date": "2026-12-22T06:00:00+01:00"
+      "title": "Tøflene- med Lena Lindahl",
+      "date": "2026-12-23T06:00:00+01:00"
     }
   },
   {
@@ -1072,8 +1072,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Svigers: Lytterspørsmål (2:2)",
-      "date": "2026-12-16T05:00:00+01:00"
+      "title": "Kunsten å skilles",
+      "date": "2026-12-23T05:00:00+01:00"
     }
   },
   {
@@ -1193,8 +1193,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "På besøk inni bestefar",
-      "date": "2026-12-22T06:00:00+01:00"
+      "title": "Feirer jul med fotlenke og sopelime",
+      "date": "2026-12-23T06:00:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Historien om Anne-dukken: Slik ble vi livreddere",
-      "date": "2026-12-22T05:59:00+01:00"
+      "title": "Drapsgåte: Juleklassikerens mørke historie",
+      "date": "2026-12-23T05:59:00+01:00"
     }
   },
   {
@@ -1892,8 +1892,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Håndball-EM for dummies",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "Sportsdeskens idrettsgalla ",
+      "date": "2026-12-23T06:00:00+01:00"
     }
   },
   {
@@ -2234,8 +2234,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Høne å plukke med Hanna Martine",
-      "date": "2026-12-16T06:00:00+01:00"
+      "title": "– Slutt å chatteknulle, Martha!",
+      "date": "2026-12-23T06:00:00+01:00"
     }
   },
   {
