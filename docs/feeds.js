@@ -372,8 +372,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "EU vil forby sleipe salgstriks",
-      "date": "2026-12-22T10:00:00+01:00"
+      "title": "Året i Afrika",
+      "date": "2026-12-23T13:00:00+01:00"
     }
   },
   {
@@ -1502,8 +1502,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hennings russiske juletradisjon",
-      "date": "2026-12-22T09:05:00+01:00"
+      "title": "Mia Hundvin sin motivasjonstale til det nye året",
+      "date": "2026-12-23T09:05:00+01:00"
     }
   },
   {
@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Rødgrønn juleavslutning",
-      "date": "2026-12-22T08:00:00+01:00"
+      "title": "Borgerfredens sammenbrudd",
+      "date": "2026-12-23T08:00:00+01:00"
     }
   },
   {
