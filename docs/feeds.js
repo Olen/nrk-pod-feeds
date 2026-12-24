@@ -770,8 +770,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Grøt og kåte gummibjørner",
-      "date": "2026-12-23T06:00:00+01:00"
+      "title": "Deilig er jorden-potpurri",
+      "date": "2026-12-24T06:00:00+01:00"
     }
   },
   {
@@ -1085,8 +1085,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Antikk dong på avveie",
-      "date": "2026-12-17T06:00:00+01:00"
+      "title": "Trefluenser",
+      "date": "2026-12-24T06:00:00+01:00"
     }
   },
   {
@@ -1193,8 +1193,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Feirer jul med fotlenke og sopelime",
-      "date": "2026-12-23T06:00:00+01:00"
+      "title": "Hva faen er myrra?",
+      "date": "2026-12-24T06:00:00+01:00"
     }
   },
   {
