@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:23:44 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:23:40 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    <item>
+      <title>Der tanker møtes:  Frans av Assisi - verdens mest berømte helgen</title>
+      <description><![CDATA[Frans var født rik, men valgte fattigdommen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:48</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
     <item>
       <title>Der tanker møtes:  Vi blir kvalt av regler</title>
       <description><![CDATA[Stadig flere regler, systemer og byråkrati gjør oss utslitte og ulykkelige, hevder tysk stjernesosiolog.]]></description>
@@ -97,15 +106,6 @@ ansvaret ikke er oppfunnet, sier historiker.]]></description>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/ecb8940f-40d0-4412-a1c4-e25a0b4b0672_9f19ffe1-ba60-413b-8e91-a3bc2638e482_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>56:05</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
-    </item>
-    <item>
-      <title>Der tanker møtes: Stadig mer vann og mat i boden</title>
-      <description><![CDATA[Før skulle vi greie oss selv i 48 timer. Nå er det en uke. Skjer det en ansvarsforskyvning  fra stat til borger? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/cd2517ad-9d65-40eb-8a3d-c89005eac7ca_b28ee8a6-1ea1-4972-8625-92344ed99ab0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/cd2517ad-9d65-40eb-8a3d-c89005eac7ca_b28ee8a6-1ea1-4972-8625-92344ed99ab0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>21:05</itunes:duration>
-      <pubDate>Tue, 27 Oct 2026 14:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     </item>
   </channel>

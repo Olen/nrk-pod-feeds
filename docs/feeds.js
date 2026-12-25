@@ -991,10 +991,10 @@ const feeds = [
     "description": "Kork gir deg musikk for alle stemninger og anledninger.",
     "image": "https://gfx.nrk.no/bUxGv0Sq_Vx0torVqM5tBQ5Rf_EaqOj4iTCVOAsJQaBg.jpg",
     "season": null,
-    "enabled": false,
+    "enabled": true,
     "last_episode": {
-      "title": "Jul med Kork: I'll Be Home For Christmas",
-      "date": "2026-11-10T16:15:00+01:00"
+      "title": "Monsen og Kork ved Rondane: Norsk Dans nr. 2",
+      "date": "2026-12-25T06:12:00+01:00"
     }
   },
   {
@@ -1193,8 +1193,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hva faen er myrra?",
-      "date": "2026-12-24T06:00:00+01:00"
+      "title": "Slik blir 2027, kanskje",
+      "date": "2026-12-25T06:00:00+01:00"
     }
   },
   {
@@ -1905,8 +1905,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Jenta mi i mørten",
-      "date": "2026-12-18T06:00:00+01:00"
+      "title": "Språklige snakkiser ",
+      "date": "2026-12-25T06:00:00+01:00"
     }
   },
   {
@@ -2276,8 +2276,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Der tanker møtes:  Vi blir kvalt av regler",
-      "date": "2026-12-17T12:00:00+01:00"
+      "title": "Der tanker møtes:  Frans av Assisi - verdens mest berømte helgen",
+      "date": "2026-12-25T06:00:00+01:00"
     }
   },
   {

@@ -8,100 +8,99 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 10 Nov 2026 17:46:27 +0000</lastBuildDate>
-    <pubDate>Tue, 10 Nov 2026 16:15:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:23:26 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 06:12:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bUxGv0Sq_Vx0torVqM5tBQW5fFXrNoL3STCVOAsJQaBg.jpg"/>
     <item>
-      <title>Jul med Kork: I'll Be Home For Christmas</title>
-      <description><![CDATA[Ane Brun]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/eff709dd-7aa1-4688-a790-02c213bb2262_0c94a2b0-a021-4422-b9e1-207e0e425abf_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/eff709dd-7aa1-4688-a790-02c213bb2262_0c94a2b0-a021-4422-b9e1-207e0e425abf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:24</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 16:15:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Norsk Dans nr. 2</title>
+      <description><![CDATA[Musikken fra konserten Kork og Monsen ved Rondane]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/78d50410-bae1-44d5-9ce1-ddb565b5ea48_b080b3d8-d398-409b-ab07-baf2f48b4e89_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/78d50410-bae1-44d5-9ce1-ddb565b5ea48_b080b3d8-d398-409b-ab07-baf2f48b4e89_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:23</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:12:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Når snøen smelter</title>
-      <description><![CDATA[Astrid S]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/d83ada53-4c56-41ab-b3c3-da4bcdd01bfd_ab2445fa-6706-46a5-8993-0e4dba3322bb_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/d83ada53-4c56-41ab-b3c3-da4bcdd01bfd_ab2445fa-6706-46a5-8993-0e4dba3322bb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:59</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 16:04:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Ved Rondane</title>
+      <description><![CDATA[Musikken fra konserten Kork og Monsen ved Rondane]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/7f8a056d-c22a-4acb-a6ed-5fdbdb7d5491_e18cbe23-cdb5-442f-9987-f2c72654da13_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/7f8a056d-c22a-4acb-a6ed-5fdbdb7d5491_e18cbe23-cdb5-442f-9987-f2c72654da13_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>04:01</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:11:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Når himmelen faller ned</title>
-      <description><![CDATA[Alejandro Fuentes, Espen Lind, Askil Holm, Nick Davies, Kurt Nilsen]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/a54074ce-5df0-4842-be43-ffa334f6fe1a_9b1f8845-75c3-4050-8ff4-375175714e3d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/a54074ce-5df0-4842-be43-ffa334f6fe1a_9b1f8845-75c3-4050-8ff4-375175714e3d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:49</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 15:55:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Morgenstemning fra Peer Gynt</title>
+      <description><![CDATA[Musikken fra konserten Kork og Monsen ved Rondane]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/51dcfb2f-f31e-4757-a359-def606c41f06_b86d9826-4ab7-4062-b7cd-f54bb4818889_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/51dcfb2f-f31e-4757-a359-def606c41f06_b86d9826-4ab7-4062-b7cd-f54bb4818889_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>04:01</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:10:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Selmas sang</title>
-      <description><![CDATA[Eva Weel Skram]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/7745ecba-51fb-4997-ba14-bbef73925afc_3480d1b7-656d-47e7-8b07-3747dfa4e5f7_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/7745ecba-51fb-4997-ba14-bbef73925afc_3480d1b7-656d-47e7-8b07-3747dfa4e5f7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:52</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 15:35:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Fjellvandringer</title>
+      <description><![CDATA[Emil Kárlsen er gjest konserten med Kork og Monsen ved Rondane]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/baec739d-cfae-47eb-86b8-99f62d7bd9b9_532615f8-cf2b-450e-b746-e6e08221288d_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/baec739d-cfae-47eb-86b8-99f62d7bd9b9_532615f8-cf2b-450e-b746-e6e08221288d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>05:18</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:09:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Hallelujah</title>
-      <description><![CDATA[Det Norske Solistkor 
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/d744349c-521b-49e3-b171-48d0ee3e4c4f_1017ef06-38e5-419c-a027-b5972f473243_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/d744349c-521b-49e3-b171-48d0ee3e4c4f_1017ef06-38e5-419c-a027-b5972f473243_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:36</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 15:10:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Trumpet tune</title>
+      <description><![CDATA[Raymond Enoksens musikk til Monsen og nasjonalparkene]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/a40b0869-b5e9-4c6a-863d-2372d56d5e4d_ba751026-b46c-4074-a349-c0143e6b0adb_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/a40b0869-b5e9-4c6a-863d-2372d56d5e4d_ba751026-b46c-4074-a349-c0143e6b0adb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:30</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:08:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Julens gåte</title>
-      <description><![CDATA[Espen Beranek Holm ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/87586120-d1c1-4cb4-af56-a8248a737105_364bad76-9d3a-4275-b69c-2e67f009b024_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/87586120-d1c1-4cb4-af56-a8248a737105_364bad76-9d3a-4275-b69c-2e67f009b024_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:12</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 15:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Arctic Pulse</title>
+      <description><![CDATA[Raymond Enoksens musikk til Monsen og nasjonalparkene]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/3e9868f6-61eb-4c17-951d-1d8ea2abe55c_bbc3edef-dd1a-4cbb-8414-bf6388244e2f_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/3e9868f6-61eb-4c17-951d-1d8ea2abe55c_bbc3edef-dd1a-4cbb-8414-bf6388244e2f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:23</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:07:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Jon Blund</title>
-      <description><![CDATA[Nils Bech]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/fbcd9d71-f779-42e0-9727-6a858fa4f8f4_c95000ff-efbb-4dc0-ad9e-94e8709f3e26_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/fbcd9d71-f779-42e0-9727-6a858fa4f8f4_c95000ff-efbb-4dc0-ad9e-94e8709f3e26_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:00</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 14:40:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Whistling in the wind</title>
+      <description><![CDATA[Raymond Enoksens musikk til Monsen og nasjonalparkene]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/e4ec5080-df85-45ac-b23b-7a1f84c5f54f_c0452c66-5594-4941-be40-74f9d66a9776_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/e4ec5080-df85-45ac-b23b-7a1f84c5f54f_c0452c66-5594-4941-be40-74f9d66a9776_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:21</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:06:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Fairytale Of New York</title>
-      <description><![CDATA[Tuva Syvertsen og Amund Maarud]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/58de0338-a4a7-49e3-bbe1-a4d1b16a6d35_5f37a41b-12e1-4dae-a8b1-858e60ae3790_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/58de0338-a4a7-49e3-bbe1-a4d1b16a6d35_5f37a41b-12e1-4dae-a8b1-858e60ae3790_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>05:13</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 14:24:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Beautiful Horizons</title>
+      <description><![CDATA[Raymond Enoksens musikk til Monsen og nasjonalparkene]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/b9a41fe8-5f97-4f72-8379-8e1503e07c28_893da235-e80f-4e33-88b1-96e45c000102_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/b9a41fe8-5f97-4f72-8379-8e1503e07c28_893da235-e80f-4e33-88b1-96e45c000102_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>05:19</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:05:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Vi tenner våre lykter</title>
-      <description><![CDATA[Marit Larsen og Kråkesølv]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/06c76dc7-c933-4675-b940-e7dcad73e62f_2c5bb87f-69b4-43d6-afc1-2696cf87540d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/06c76dc7-c933-4675-b940-e7dcad73e62f_2c5bb87f-69b4-43d6-afc1-2696cf87540d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:43</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 14:14:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Music for the lonely man</title>
+      <description><![CDATA[Raymond Enoksens musikk til Monsen og nasjonalparkene]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/7521086f-7c71-43fd-b84d-42d776c09fd7_a0c07c48-1a01-420a-bc08-2ac9bcae4fdd_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/7521086f-7c71-43fd-b84d-42d776c09fd7_a0c07c48-1a01-420a-bc08-2ac9bcae4fdd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:27</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:04:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
     <item>
-      <title>Jul med Kork: Siste dans</title>
-      <description><![CDATA[Delara]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/6cc12730-6a83-495c-ba3e-a79121de839c_cac85c70-2b8e-4d33-b30c-f49ca8b300b1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/6cc12730-6a83-495c-ba3e-a79121de839c_cac85c70-2b8e-4d33-b30c-f49ca8b300b1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>04:00</itunes:duration>
-      <pubDate>Tue, 10 Nov 2026 13:48:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mybvBwk2rqNl7cMIliC7Ywz1Lx_xRQNhwNJmpOJuqvRA.jpg"/>
+      <title>Monsen og Kork ved Rondane: Me, my dog and Wilderness</title>
+      <description><![CDATA[Raymond Enoksens musikk til Monsen og nasjonalparkene]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kringkastingsorkestret_/5baae0b6-4ece-4bb7-b195-0c2163bf81ea_be041a29-fde8-437d-ad8c-00efa0253b3b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kringkastingsorkestret_/5baae0b6-4ece-4bb7-b195-0c2163bf81ea_be041a29-fde8-437d-ad8c-00efa0253b3b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:14</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:03:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ypMlPA_WcIoPA6xb6WiIjAWyE3-0F4kvTXpQYY-4KetA.jpg"/>
     </item>
   </channel>
 </rss>
