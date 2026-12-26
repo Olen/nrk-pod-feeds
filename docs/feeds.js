@@ -2165,8 +2165,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Støre vil skjerme barna",
-      "date": "2026-12-19T14:00:00+01:00"
+      "title": "Årskavalkade Ukeslutt 2026",
+      "date": "2026-12-26T14:30:00+01:00"
     }
   },
   {
