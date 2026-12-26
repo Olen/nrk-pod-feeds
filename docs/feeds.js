@@ -164,8 +164,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Æsj",
-      "date": "2026-12-22T06:00:00+01:00"
+      "title": "En gave fra oss",
+      "date": "2026-12-26T06:00:00+01:00"
     }
   },
   {
@@ -1106,8 +1106,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Høydepunkter fra 2025 - nr. 13",
-      "date": "2026-12-19T11:30:00+01:00"
+      "title": "Høydepunkter fra 2026 - nr. 1",
+      "date": "2026-12-26T09:00:00+01:00"
     }
   },
   {
