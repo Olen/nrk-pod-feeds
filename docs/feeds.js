@@ -246,10 +246,10 @@ const feeds = [
     "id": "debatten",
     "title": "De 10 siste fra Debatten",
     "name": "Debatten",
-    "description": "Hør sendingen med programlederne Åsa Vartdal og Espen Aas, som også forklarer hvilke valg redaksjonen har gjort og oppsummerer sendingen. ",
-    "image": "https://gfx.nrk.no/jzkUejPy1Yhr9c1YAihIMgW6cdk9xfhWoJPhChAaml_A.jpg",
+    "description": "Hør sendingen med programleder Steinar Suvatne, som også forklarer hvilke valg redaksjonen har gjort og oppsummerer sendingen. ",
+    "image": "https://gfx.nrk.no/Eo6YRqFb-dJ0W_Guj6HIRgJimQOvGmiQSMczRYD2C4Qg.jpg",
     "season": null,
-    "enabled": true,
+    "enabled": false,
     "last_episode": {
       "title": "Politisk toppmøte",
       "date": "2026-11-26T22:05:00+01:00"
@@ -607,7 +607,7 @@ const feeds = [
     "description": "Bli med gjengen i Bablo på nye gøyale sprell! På dette biblioteket kan man bable, tulle og gjøre alt som er rart.",
     "image": "https://gfx.nrk.no/GWbZ_dg2XpQIJb2D1TC0IwzhkgZYH4VC11qPpfxlloNw.jpg",
     "season": null,
-    "enabled": true,
+    "enabled": false,
     "last_episode": {
       "title": "Evens drømmekjæreste?",
       "date": "2026-11-27T06:01:00+01:00"
@@ -2202,8 +2202,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Sunniva Gylver: Å elske og å miste",
-      "date": "2026-12-22T06:00:00+01:00"
+      "title": "Panelet: Ensomhet",
+      "date": "2026-12-27T06:00:00+01:00"
     }
   },
   {
