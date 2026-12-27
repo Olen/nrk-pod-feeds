@@ -24,8 +24,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Forskningsfronten: Vå julegave til deg",
-      "date": "2026-12-23T06:00:00+01:00"
+      "title": "Einstein - på sporet av den tøyde tid: Elleve år seinere (12:12)",
+      "date": "2026-12-27T19:52:00+01:00"
     }
   },
   {
