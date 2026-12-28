@@ -1482,7 +1482,7 @@
         "description": "Sportsåret 2026 ble et av tidenes mest minnerike, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen – og litt til. ",
         "image": "https://gfx.nrk.no/Af6kVnsMQIPKkzgTkMyFewdyaB5Woh_hVbAgwLA1rzlQ.jpg",
         "season": null,
-        "enabled": false
+        "enabled": true
     },
     {
         "id": "revolusjonen",
