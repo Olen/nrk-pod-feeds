@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Borgerfredens sammenbrudd",
-      "date": "2026-12-23T08:00:00+01:00"
+      "title": "Lite parti, stor makt",
+      "date": "2026-12-28T08:00:00+01:00"
     }
   },
   {
@@ -1674,7 +1674,11 @@ const feeds = [
     "description": "Sportsåret 2026 ble et av tidenes mest minnerike, men hvilket øyeblikk var størst? Therese Johaug, Mia Hundvin, Andrine Hegerberg og Jan Petter Saltvedt tar rangeringen – og litt til. ",
     "image": "https://gfx.nrk.no/Af6kVnsMQIPKkzgTkMyFewdyaB5Woh_hVbAgwLA1rzlQ.jpg",
     "season": null,
-    "enabled": false
+    "enabled": true,
+    "last_episode": {
+      "title": "Idrettsåret: Beste øyeblikk og største hakeslepp",
+      "date": "2026-12-28T06:00:00+01:00"
+    }
   },
   {
     "id": "revolusjonen",
