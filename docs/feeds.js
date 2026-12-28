@@ -372,8 +372,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Året i Afrika",
-      "date": "2026-12-23T13:00:00+01:00"
+      "title": "Europa i endring – kva no?",
+      "date": "2026-12-28T06:00:00+01:00"
     }
   },
   {
@@ -836,8 +836,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Når saksen begynner å gli gjennom papiret.",
-      "date": "2026-12-21T06:00:00+01:00"
+      "title": "Lyden av smuler i støvsugeren",
+      "date": "2026-12-28T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Slik blir juleværet",
-      "date": "2026-12-23T05:59:00+01:00"
+      "title": "Missil skutt ned i Finland: – Ser tegn på at Russland har rotet det til",
+      "date": "2026-12-28T05:59:00+01:00"
     }
   },
   {
@@ -1030,8 +1030,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Tøflene- med Lena Lindahl",
-      "date": "2026-12-23T06:00:00+01:00"
+      "title": "Eventyrfuglen - med Terje Torkildsen",
+      "date": "2026-12-28T06:00:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Drapsgåte: Juleklassikerens mørke historie",
-      "date": "2026-12-23T05:59:00+01:00"
+      "title": "Studentdrapene i Idaho: Saken som rystet USA",
+      "date": "2026-12-28T05:59:00+01:00"
     }
   },
   {
