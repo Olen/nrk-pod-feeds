@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Langtidsstekt grillpølse og romjul-starterpack",
-      "date": "2026-12-22T06:00:00+01:00"
+      "title": "Nyttårsplaner, gråting og alternative banneord (Spøtta-spesial #12)",
+      "date": "2026-12-29T06:00:00+01:00"
     }
   },
   {
@@ -164,8 +164,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "En gave fra oss",
-      "date": "2026-12-26T06:00:00+01:00"
+      "title": "Alene hjemme",
+      "date": "2026-12-29T06:00:00+01:00"
     }
   },
   {
@@ -372,8 +372,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Europa i endring – kva no?",
-      "date": "2026-12-28T06:00:00+01:00"
+      "title": "Krig og håp i Midtausten",
+      "date": "2026-12-29T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Missil skutt ned i Finland: – Ser tegn på at Russland har rotet det til",
-      "date": "2026-12-28T05:59:00+01:00"
+      "title": "Flere fordømmer USA etter angrep",
+      "date": "2026-12-29T05:59:00+01:00"
     }
   },
   {
@@ -1030,8 +1030,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Eventyrfuglen - med Terje Torkildsen",
-      "date": "2026-12-28T06:00:00+01:00"
+      "title": "Etiopia - med Svein Sæter",
+      "date": "2026-12-29T06:00:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Studentdrapene i Idaho: Saken som rystet USA",
-      "date": "2026-12-28T05:59:00+01:00"
+      "title": "Harila slo verdensrekord – så kom anklagene",
+      "date": "2026-12-29T05:59:00+01:00"
     }
   },
   {
@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Lite parti, stor makt",
-      "date": "2026-12-28T08:00:00+01:00"
+      "title": "Hva er skoleplanen?",
+      "date": "2026-12-29T08:00:00+01:00"
     }
   },
   {
@@ -2206,8 +2206,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Panelet: Ensomhet",
-      "date": "2026-12-27T06:00:00+01:00"
+      "title": "Selene Lie: Fra sjalu til trygg",
+      "date": "2026-12-29T06:00:00+01:00"
     }
   },
   {
