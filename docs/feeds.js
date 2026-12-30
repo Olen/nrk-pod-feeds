@@ -238,8 +238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Trump møter Eisenkot",
-      "date": "2026-12-22T19:00:00+01:00"
+      "title": "Årskavalkade 2026",
+      "date": "2026-12-30T09:00:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "DNA-gåten: Politiet trodde barna var bortført  ",
-      "date": "2026-12-30T05:59:00+01:00"
+      "title": "Trumps angrep mot Cuba: Dette er bakteppet",
+      "date": "2026-12-30T13:30:00+01:00"
     }
   },
   {
@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Hva er skoleplanen?",
-      "date": "2026-12-29T08:00:00+01:00"
+      "title": "Folk flest - hva mener vi?",
+      "date": "2026-12-30T08:00:00+01:00"
     }
   },
   {
