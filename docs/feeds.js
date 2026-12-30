@@ -372,8 +372,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Krig og håp i Midtausten",
-      "date": "2026-12-29T06:00:00+01:00"
+      "title": "I Putins Russland",
+      "date": "2026-12-30T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Flere fordømmer USA etter angrep",
-      "date": "2026-12-29T05:59:00+01:00"
+      "title": "Bør honnørbilletten fjernes?",
+      "date": "2026-12-30T05:59:00+01:00"
     }
   },
   {
@@ -1030,8 +1030,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Etiopia - med Svein Sæter",
-      "date": "2026-12-29T06:00:00+01:00"
+      "title": "Lys - med Ingelin Røssland",
+      "date": "2026-12-30T06:00:00+01:00"
     }
   },
   {
@@ -1072,8 +1072,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kunsten å skilles",
-      "date": "2026-12-23T05:00:00+01:00"
+      "title": "På hjertet: Nyttårsforsett",
+      "date": "2026-12-30T05:00:00+01:00"
     }
   },
   {
@@ -1473,8 +1473,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Harila slo verdensrekord – så kom anklagene",
-      "date": "2026-12-29T05:59:00+01:00"
+      "title": "DNA-gåten: Politiet trodde barna var bortført  ",
+      "date": "2026-12-30T05:59:00+01:00"
     }
   },
   {
@@ -2238,8 +2238,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "– Slutt å chatteknulle, Martha!",
-      "date": "2026-12-23T06:00:00+01:00"
+      "title": "– Takk for det gamla! ",
+      "date": "2026-12-30T06:00:00+01:00"
     }
   },
   {
