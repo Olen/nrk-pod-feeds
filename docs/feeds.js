@@ -651,8 +651,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Den drapsdømte sjubarnsmoren: Undercover (2:2)",
-      "date": "2026-12-19T06:02:00+01:00"
+      "title": "Kommer 2.  januar: Infernoet i Lærdal",
+      "date": "2026-12-31T06:00:00+01:00"
     }
   },
   {
@@ -849,8 +849,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Bør honnørbilletten fjernes?",
-      "date": "2026-12-30T05:59:00+01:00"
+      "title": "En kjapp tur gjennom 2026",
+      "date": "2026-12-31T05:59:00+01:00"
     }
   },
   {
@@ -1542,8 +1542,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Folk flest - hva mener vi?",
-      "date": "2026-12-30T08:00:00+01:00"
+      "title": "Et robust amerikansk demokrati? ",
+      "date": "2026-12-31T08:00:00+01:00"
     }
   },
   {
