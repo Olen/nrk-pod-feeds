@@ -95,8 +95,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Nyttårsplaner, gråting og alternative banneord (Spøtta-spesial #12)",
-      "date": "2026-12-29T06:00:00+01:00"
+      "title": "Spådommer, selvsabotasje og Spotify Wrapped",
+      "date": "2027-01-01T12:00:00+01:00"
     }
   },
   {
