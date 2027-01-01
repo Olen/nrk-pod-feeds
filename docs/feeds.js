@@ -1909,8 +1909,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Språklige snakkiser ",
-      "date": "2026-12-25T06:00:00+01:00"
+      "title": "Flere språklige snakkiser",
+      "date": "2027-01-01T06:00:00+01:00"
     }
   },
   {
