@@ -304,7 +304,7 @@ const feeds = [
     "description": "Nok en hektisk uke for komiker Nora Svenningsen. Her er hennes verbale dagbok, hvor du er med på å fargelegge sidene. ",
     "image": "https://gfx.nrk.no/iwMfyKldOm1FNBXz-pm-JABApeP1Y3oH65kDwuHMWYOg.jpg",
     "season": null,
-    "enabled": true,
+    "enabled": false,
     "last_episode": {
       "title": "Er jeg rasist og homofob?",
       "date": "2026-12-03T06:00:00+01:00"
@@ -651,8 +651,8 @@ const feeds = [
     "season": null,
     "enabled": true,
     "last_episode": {
-      "title": "Kommer 2.  januar: Infernoet i Lærdal",
-      "date": "2026-12-31T06:00:00+01:00"
+      "title": "Infernoet i Lærdal",
+      "date": "2027-01-02T06:00:00+01:00"
     }
   },
   {
