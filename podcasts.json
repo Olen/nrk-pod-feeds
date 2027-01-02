@@ -260,7 +260,7 @@
         "description": "Nok en hektisk uke for komiker Nora Svenningsen. Her er hennes verbale dagbok, hvor du er med på å fargelegge sidene. ",
         "image": "https://gfx.nrk.no/iwMfyKldOm1FNBXz-pm-JABApeP1Y3oH65kDwuHMWYOg.jpg",
         "season": null,
-        "enabled": true
+        "enabled": false
     },
     {
         "id": "ding_dong_du_er_doed",
